@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attacks on NCP Members – Incident Tracker</title>
+<meta name="description" content="A daily-updated record of reported attacks and threats against members of Bangladesh's National Citizen Party (NCP) and its affiliated wings.">
+<meta property="og:title" content="Attacks on NCP Members – Incident Tracker">
+<meta property="og:description" content="Daily-updated record of reported attacks and threats against NCP members, with sources.">
+<style>
+:root{--bg:#faf9f6;--panel:#fff;--fg:#1d1d1b;--muted:#6b6a65;--line:#e4e2dc;--accent:#b3261e;--bar:#c2410c;--chip:#f1efe9}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--panel:#1f1f1c;--fg:#ecebe6;--muted:#a3a19a;--line:#33322e;--accent:#f2786f;--bar:#f08a4b;--chip:#2a2a26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 20px 60px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px}
+.lede{font-size:17px;max-width:75ch;margin:0 0 6px}
+.note{color:var(--muted);font-size:13px;margin:0 0 26px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
+.card h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.big{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-variant-numeric:tabular-nums}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:30px}
+.bar{display:grid;grid-template-columns:minmax(90px,40%) 1fr;align-items:center;gap:10px;margin:6px 0;font-size:13px}
+.bar .lbl{text-align:right;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .trk{display:flex;align-items:center;gap:6px}
+.bar .fill{height:16px;background:var(--bar);border-radius:3px;min-width:2px}
+.bar .n{font-variant-numeric:tabular-nums}
+h2{font-size:20px;margin:0 0 10px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+select,input[type=search]{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg)}
+input[type=search]{flex:1 1 220px;max-width:340px}
+.count{color:var(--muted);font-size:13px}
+.list{display:grid;gap:12px}
+.inc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.inc-top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin-bottom:4px}
+.inc-date{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.chip{background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12px;white-space:nowrap}
+.chip.party{color:var(--accent);font-weight:600}
+.inc h4{margin:2px 0 2px;font-size:16px}
+.pos{color:var(--muted);font-size:13px;margin:0 0 8px}
+.inc p{margin:0 0 8px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;font-size:13px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+.src a{color:inherit;margin-right:10px;white-space:nowrap}
+@media (max-width:560px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
+details{margin-top:34px;color:var(--muted);font-size:13px}
+details summary{cursor:pointer;color:var(--fg);font-weight:600}
+footer{margin-top:28px;color:var(--muted);font-size:12px}
+.err{color:var(--accent)}
+.skel{display:inline-block;min-width:2ch;background:var(--chip);border-radius:4px;color:transparent}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Attacks on NCP Members – Incident Tracker</h1>
+<p class="lede" id="lede"><span class="skel">Loading…</span></p>
+<p class="note">Last updated <b id="updated">…</b>. Updated every day from Bangladeshi newspapers and public Facebook posts. Attackers are listed as alleged in the reports; denials and police versions are shown where reported.</p>
+</header>
+
+<section class="tiles">
+<div class="card"><h3>Incidents recorded</h3><div class="big" id="t-total">–</div></div>
+<div class="card"><h3>Districts affected (in Bangladesh)</h3><div class="big" id="t-districts">–</div></div>
+<div class="card"><h3>Homes or offices set on fire</h3><div class="big" id="t-arson">–</div></div>
+<div class="card"><h3>Most recent incident</h3><div class="big" id="t-latest">–</div></div>
+</section>
+
+<section class="charts">
+<div class="card"><h3>Who is alleged to be behind the attacks</h3><div id="c-party"></div></div>
+<div class="card"><h3>Where the incidents happened</h3><div id="c-district"></div></div>
+<div class="card"><h3>Incidents by month</h3><div id="c-month"></div></div>
+</section>
+
+<section>
+<h2>All incidents</h2>
+<div class="filters">
+<select id="f-party" aria-label="Alleged attacker"><option value="">All alleged attackers</option></select>
+<select id="f-district" aria-label="District"><option value="">All districts</option></select>
+<input id="f-q" type="search" placeholder="Search name, place, description…" aria-label="Search incidents">
+<span class="count" id="count"></span>
+</div>
+<div class="list" id="list"></div>
+</section>
+
+<details>
+<summary>How this tracker is compiled</summary>
+<ul>
+<li>Coverage starts on 28 September 2026. Each day the latest Bangla and English news (Prothom Alo, The Daily Star, TBS, Jugantor, Ajker Patrika, Bhorer Kagoj, Amar Desh, bdnews24, Dhaka Tribune, New Age and others) and public Facebook posts are checked for new incidents.</li>
+<li>Included: physical and armed attacks, abductions and beatings, arson or petrol bombs on homes and party offices, and credible death threats against members of the NCP and its wings (Jatiya Chhatra Shakti, Jatiya Juboshakti, Jatiya Swechchhasebak Shakti, diaspora units).</li>
+<li>The attacker and party are as alleged by the victim, the NCP or the report. They are not findings of guilt. Where the accused deny it, or police give a different account, that is noted.</li>
+<li>District counts cover Bangladesh only; incidents abroad are listed as “Abroad”. Any mention of BNP, Chhatra Dal or Jubo Dal counts as BNP; Awami League includes suspected cases; incidents naming both are shown separately.</li>
+<li>Existing entries are updated when new facts appear (arrests, cases filed, change in condition). The full data is available as <a href="data.json">data.json</a>.</li>
+</ul>
+</details>
+<footer>Each incident links to the news reports it is based on.</footer>
+</div>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const fmtDate = (s) => {
+    if (!s) return '–';
+    const d = new Date(s + 'T00:00:00Z');
+    if (isNaN(d)) return s;
+    return d.toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+  };
+  const group = (r) => {
+    const p = (r.attacker_party || '').toLowerCase();
+    const bnp = /bnp|chhatra dal|jubo ?dal|swechchhasebak dal/.test(p);
+    const al = /awami|chhatra league|jubo league/.test(p);
+    const jam = /jamaat|shibir/.test(p);
+    if (bnp && al) return 'BNP + Awami League';
+    if (bnp) return 'BNP or its wings';
+    if (al) return 'Awami League';
+    if (jam) return 'Jamaat / Shibir';
+    return 'Unknown';
+  };
+  const distOf = (r) => /^Abroad/i.test(r.district || '') ? 'Abroad' : (r.district || 'Not stated');
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const count = (rows, fn) => { const m = {}; rows.forEach((r) => { const k = fn(r); m[k] = (m[k] || 0) + 1; }); return m; };
+
+  function bars(container, entries) {
+    container.replaceChildren();
+    const max = Math.max(1, ...entries.map((e) => e[1]));
+    entries.forEach(([label, n]) => {
+      const row = el('div', 'bar');
+      const l = el('div', 'lbl', label); l.title = label;
+      const trk = el('div', 'trk');
+      const f = el('div', 'fill'); f.style.width = (n / max * 85) + '%';
+      trk.append(f, el('span', 'n', String(n)));
+      row.append(l, trk);
+      container.appendChild(row);
+    });
+  }
+
+  let all = [];
+  const state = {party: '', district: '', q: ''};
+
+  function renderList() {
+    const rows = all.filter((r) => {
+      if (state.party && group(r) !== state.party) return false;
+      if (state.district && distOf(r) !== state.district) return false;
+      if (state.q) {
+        const hay = [r.name, r.position, r.district, r.location, r.type, r.description, r.alleged_attacker, r.attacker_party, r.condition].join(' ').toLowerCase();
+        if (!hay.includes(state.q)) return false;
+      }
+      return true;
+    });
+    $('count').textContent = 'Showing ' + rows.length + ' of ' + all.length;
+    const list = $('list');
+    list.replaceChildren();
+    if (!rows.length) { list.appendChild(el('p', 'count', 'No incidents match these filters.')); return; }
+    rows.forEach((r) => {
+      const c = el('article', 'inc');
+      const top = el('div', 'inc-top');
+      top.append(el('span', 'inc-date', fmtDate(r.date)), el('span', 'chip', r.district || 'Not stated'), el('span', 'chip', r.type || ''), el('span', 'chip party', r.attacker_party || 'Not stated'));
+      c.appendChild(top);
+      c.appendChild(el('h4', null, r.name || ''));
+      c.appendChild(el('div', 'pos', r.position || ''));
+      c.appendChild(el('p', null, r.description || ''));
+      const dl = el('dl', 'kv');
+      [['Alleged attacker', r.alleged_attacker], ['Condition', r.condition], ['Case / police action', r.case_police_action], ['Location', r.location], ['Reliability', r.reliability]].forEach(([k, v]) => {
+        if (!v) return;
+        dl.append(el('dt', null, k), el('dd', null, v));
+      });
+      const srcs = (r.sources || '').split('|').map((s) => s.trim()).filter(Boolean);
+      if (srcs.length) {
+        const dd = el('dd', 'src');
+        srcs.forEach((u) => {
+          if (/^https?:\/\//i.test(u)) {
+            const a = el('a', null, (() => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } })());
+            a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
+            dd.appendChild(a);
+          } else dd.appendChild(el('span', null, u));
+        });
+        dl.append(el('dt', null, 'Sources'), dd);
+      }
+      c.appendChild(dl);
+      list.appendChild(c);
+    });
+  }
+
+  fetch('data.json?v=' + Date.now(), {cache: 'no-store'})
+    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then((d) => {
+      all = (d.incidents || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.name || '').localeCompare(b.name || ''));
+      $('updated').textContent = fmtDate(d.last_updated);
+      const districts = new Set(all.map((r) => r.district).filter((x) => x && !/^Abroad/i.test(x) && x !== 'Not stated'));
+      const arson = all.filter((r) => /arson|fire|petrol/i.test(r.type || '')).length;
+      const latest = all[0];
+      $('t-total').textContent = all.length;
+      $('t-districts').textContent = districts.size;
+      $('t-arson').textContent = arson;
+      $('t-latest').textContent = latest ? fmtDate(latest.date) : '–';
+      const lede = $('lede'); lede.replaceChildren();
+      lede.append(el('b', null, String(all.length)), ' attacks or threats against members of the National Citizen Party and its affiliated wings have been recorded since 28 September 2026, across ', el('b', null, String(districts.size)), ' districts of Bangladesh.');
+      if (latest) lede.append(' The most recent was on ', el('b', null, fmtDate(latest.date)), ', involving ', el('b', null, latest.name), ' in ', el('b', null, latest.district), '.');
+
+      const byParty = Object.entries(count(all, group)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      const byDist = Object.entries(count(all, distOf)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      const names = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      const byMonth = Object.entries(count(all, (r) => (r.date || '').slice(0, 7))).filter(([k]) => k).sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [names[+k.slice(5, 7) - 1] + ' ' + k.slice(0, 4), n]);
+      bars($('c-party'), byParty); bars($('c-district'), byDist); bars($('c-month'), byMonth);
+
+      byParty.forEach(([p]) => $('f-party').appendChild(new Option(p, p)));
+      byDist.forEach(([p]) => $('f-district').appendChild(new Option(p, p)));
+      $('f-party').onchange = (e) => { state.party = e.target.value; renderList(); };
+      $('f-district').onchange = (e) => { state.district = e.target.value; renderList(); };
+      $('f-q').oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); renderList(); };
+      renderList();
+    })
+    .catch((e) => {
+      $('lede').replaceChildren(el('span', 'err', 'The incident list could not be loaded. Please try again later.'));
+    });
+})();
+</script>
+</body>
+</html>
