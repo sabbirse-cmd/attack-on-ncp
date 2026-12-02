@@ -87,10 +87,11 @@ footer{margin-top:28px;color:var(--muted);font-size:12px}
 <details>
 <summary>How this tracker is compiled</summary>
 <ul>
-<li>Coverage starts on 28 September 2026. Each day the latest Bangla and English news (Prothom Alo, The Daily Star, TBS, Jugantor, Ajker Patrika, Bhorer Kagoj, Amar Desh, bdnews24, Dhaka Tribune, New Age and others) and public Facebook posts are checked for new incidents.</li>
+<li>Coverage starts on 28 February 2025, when NCP was founded. Each day the latest Bangla and English news (Prothom Alo, The Daily Star, TBS, Jugantor, Ajker Patrika, Bhorer Kagoj, Amar Desh, bdnews24, Dhaka Tribune, New Age and others) and public Facebook posts are checked for new incidents.</li>
 <li>Included: physical and armed attacks, abductions and beatings, arson or petrol bombs on homes and party offices, and credible death threats against members of the NCP and its wings (Jatiya Chhatra Shakti, Jatiya Juboshakti, Jatiya Swechchhasebak Shakti, diaspora units).</li>
 <li>The attacker and party are as alleged by the victim, the NCP or the report. They are not findings of guilt. Where the accused deny it, or police give a different account, that is noted.</li>
 <li>District counts cover Bangladesh only; incidents abroad are listed as “Abroad”. Any mention of BNP, Chhatra Dal or Jubo Dal counts as BNP; Awami League includes suspected cases; incidents naming both are shown separately.</li>
+<li>A few older entries come only from a newspaper's summary list and are marked “Listed in summary only – details not verified”. Mutual clashes where both sides attacked, and incidents involving only Anti-Discrimination Student Movement members, are not included.</li>
 <li>Existing entries are updated when new facts appear (arrests, cases filed, change in condition). The full data is available as <a href="data.json">data.json</a>.</li>
 </ul>
 </details>
@@ -195,7 +196,7 @@ footer{margin-top:28px;color:var(--muted);font-size:12px}
       $('t-arson').textContent = arson;
       $('t-latest').textContent = latest ? fmtDate(latest.date) : '–';
       const lede = $('lede'); lede.replaceChildren();
-      lede.append(el('b', null, String(all.length)), ' attacks or threats against members of the National Citizen Party and its affiliated wings have been recorded since 28 September 2026, across ', el('b', null, String(districts.size)), ' districts of Bangladesh.');
+      lede.append(el('b', null, String(all.length)), ' attacks or threats against members of the National Citizen Party and its affiliated wings have been recorded since the party was founded on 28 February 2025, across ', el('b', null, String(districts.size)), ' districts of Bangladesh.');
       if (latest) lede.append(' The most recent was on ', el('b', null, fmtDate(latest.date)), ', involving ', el('b', null, latest.name), ' in ', el('b', null, latest.district), '.');
 
       const byParty = Object.entries(count(all, group)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
