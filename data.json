@@ -70,6 +70,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2025-05-16",
+   "name": "Akhter Hossen",
+   "position": "Member Secretary, NCP central committee",
+   "organisation": "NCP",
+   "district": "Not stated",
+   "location": "Village home (letter delivered by post)",
+   "type": "Death threat",
+   "description": "A letter signed with the pseudonym 'Bullet' was posted to his village home threatening to kill him and his family. He made it public on Facebook the next day.",
+   "alleged_attacker": "Unknown sender (pseudonym 'Bullet')",
+   "attacker_party": "Unknown",
+   "condition": "No physical harm",
+   "case_police_action": "Not stated",
+   "sources": "https://www.khoborsangjog.com/amp/politics/75128/",
+   "reliability": "Single outlet (plus his own Facebook post)",
+   "date_added": "2026-12-02"
+  },
+  {
    "date": "2025-06-23",
    "name": "Shafiqul Islam, Abdur Rob, Asif Uddin Samrat (+1)",
    "position": "Shafiqul – central organiser, NCP workers' wing; Abdur Rob – central organiser, Juboshakti; Asif – Dhaka metropolitan NCP leader",
@@ -155,6 +172,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2025-08-09",
+   "name": "Khalid Hasan Milu",
+   "position": "Member, NCP Rajshahi district coordination committee; former Anti-Discrimination Student Movement organiser",
+   "organisation": "NCP",
+   "district": "Rajshahi",
+   "location": "Dhuril village, Mohanpur upazila",
+   "type": "Arson attempt + threat",
+   "description": "Petrol was poured near his house at night and a roof beam set alight; a burial shroud and a note reading 'get ready, razakar' with Awami slogans were left behind. Rain stopped the fire spreading.",
+   "alleged_attacker": "Unidentified; victim and NCP suspect Awami League activists because of the slogans on the note",
+   "attacker_party": "Awami League (suspected)",
+   "condition": "No injuries; minor damage to house",
+   "case_police_action": "Police investigating; NCP said it would file a GD",
+   "sources": "https://www.ittefaq.com.bd/746301/",
+   "reliability": "Single outlet",
+   "date_added": "2026-12-02"
+  },
+  {
    "date": "2025-08-12",
    "name": "Ashraf Sheikh",
    "position": "NCP leader, Bhanga upazila",
@@ -169,6 +203,23 @@
    "case_police_action": "Not stated",
    "sources": "https://www.banglatribune.com/country/dhaka/911000",
    "reliability": "Single outlet",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2025-08-24",
+   "name": "Ataullah; Engineer Aminul Haque Chowdhury; Mustafa Suman",
+   "position": "Ataullah: Senior Joint Chief Organiser, NCP; others: NCP leaders",
+   "organisation": "NCP",
+   "district": "Dhaka",
+   "location": "Election Commission building, Agargaon",
+   "type": "Physical assault",
+   "description": "NCP leaders who had gone to the Election Commission were beaten; NCP says it happened in the presence of BNP leader Rumin Farhana by her supporters.",
+   "alleged_attacker": "Supporters of BNP leader Rumin Farhana (alleged by NCP); Rumin denies, says Ataullah pushed her first",
+   "attacker_party": "BNP",
+   "condition": "Ataullah beaten; two other leaders injured (severity not stated)",
+   "case_police_action": "Not stated",
+   "sources": "https://www.dailyapandesh.com/politics/news/39184",
+   "reliability": "Single outlet; accused denies",
    "date_added": "2026-12-02"
   },
   {
@@ -202,6 +253,40 @@
    "condition": "No injuries reported",
    "case_police_action": "Not stated",
    "sources": "https://www.jugantor.com/country-news/1026981 | https://www.khoborsangjog.com/country/mymensingh/97374",
+   "reliability": "Multiple outlets",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2025-11-10",
+   "name": "NCP central office (no person injured)",
+   "position": "Party central office, Rupayan Tower, Banglamotor",
+   "organisation": "NCP",
+   "district": "Dhaka",
+   "location": "Banglamotor (Ramna police station)",
+   "type": "Crude bomb (cocktail) attack on office",
+   "description": "Two cocktails were thrown at the NCP central office around 11pm; one exploded. NCP activists caught one attacker and handed him to police.",
+   "alleged_attacker": "Unidentified group; detained youth reportedly said he was paid Tk 5,000",
+   "attacker_party": "Unknown",
+   "condition": "No injuries reported",
+   "case_police_action": "One youth detained by Ramna police",
+   "sources": "https://www.risingbd.com/law-crime/news/628329",
+   "reliability": "Single outlet",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2025-11-12",
+   "name": "Mozammel Haque (+ other NCP activists)",
+   "position": "Chief Coordinator, NCP Ishwarganj upazila",
+   "organisation": "NCP",
+   "district": "Mymensingh",
+   "location": "Ishwarganj Upazila Health Complex",
+   "type": "Physical assault",
+   "description": "Outsiders attacked NCP activists who joined a human chain against touts and corruption at the upazila health complex.",
+   "alleged_attacker": "Outsiders allegedly brought by hospital touts; no party named",
+   "attacker_party": "Not stated",
+   "condition": "Mozammel Haque and others injured (severity not stated)",
+   "case_police_action": "Case filed by Mozammel Haque on 14 Nov 2025",
+   "sources": "https://www.ittefaq.com.bd/761512 | https://www.ittefaq.com.bd/762305 | https://www.deshrupantor.com/639283",
    "reliability": "Multiple outlets",
    "date_added": "2026-12-02"
   },
@@ -271,6 +356,23 @@
    "case_police_action": "A woman arrested on 23 Dec",
    "sources": "https://www.tbsnews.net/bangladesh/crime/ncp-khulna-divisional-head-shot-broad-daylight-1316151 | https://www.dhakatribune.com/bangladesh/399347 | https://bdnews24.com/bangladesh/edbbce8a61d6",
    "reliability": "Multiple outlets; motive disputed",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2026-01-08",
+   "name": "Habib Chowdhury",
+   "position": "Member, NCP Gazipur metropolitan committee",
+   "organisation": "NCP",
+   "district": "Gazipur",
+   "location": "Jogitola, Basan police station area",
+   "type": "Shooting (missed) + robbery",
+   "description": "Two young men posing as motorcycle buyers fired two rounds at him during a 'test ride' and fled with his motorcycle; the shots missed. NCP calls it a planned attack.",
+   "alleged_attacker": "Two unidentified young men",
+   "attacker_party": "Unknown",
+   "condition": "Unhurt",
+   "case_police_action": "Police recovered a cartridge case; investigation ongoing. (Reports give the day as 'Thursday 8 Dec', published Jan 2026 – date recorded as 8 Jan 2026.)",
+   "sources": "https://www.ekushey-tv.com/politics-news/1360873111111170401 | https://www.desh.tv/country-news/76686 | https://www.bonikbarta.com/bangladesh/7QLYDHPdd8gEETSF",
+   "reliability": "Multiple outlets; date wording inconsistent",
    "date_added": "2026-12-02"
   },
   {
@@ -359,6 +461,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2026-02-01",
+   "name": "Sultan (+ NCP activists at election camp of candidate Jarjis Kadir)",
+   "position": "NCP worker",
+   "organisation": "NCP",
+   "district": "Natore",
+   "location": "Mougram, Sukash union, Singra upazila",
+   "type": "Attack on election camp",
+   "description": "NCP candidate Jarjis Kadir's election camp was attacked and vandalised during a khichuri meal; activists were held inside for about an hour and beaten.",
+   "alleged_attacker": "Local ward Awami League president Abdul Jalil and local BNP workers (alleged by NCP worker Ashik Rahman)",
+   "attacker_party": "BNP + Awami League (alleged)",
+   "condition": "Sultan seriously injured; 2 injured in total",
+   "case_police_action": "Not stated",
+   "sources": "https://www.risingbd.com/bangladesh/news/637949 | https://www.kalbela.com/country-news/262640",
+   "reliability": "Multiple outlets",
+   "date_added": "2026-12-02"
+  },
+  {
    "date": "2026-02-02",
    "name": "Mohammad Kawsar Alam",
    "position": "NCP representative, Ward 8, Barkamta Union",
@@ -373,6 +492,23 @@
    "case_police_action": "Police confirmed",
    "sources": "https://bangla.bdnews24.com/samagrabangladesh/171ffc5ad5d5",
    "reliability": "Single outlet",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2026-02-09",
+   "name": "Suman (+ activists at Nasiruddin Patwary's campaign office)",
+   "position": "NCP activist (Dhaka-8 campaign)",
+   "organisation": "NCP",
+   "district": "Dhaka",
+   "location": "Campaign office near Poribagh Mosque, ward 21",
+   "type": "Physical assault with sharp weapons",
+   "description": "Attackers threatened to burn the campaign office for speaking against Mirza Abbas, then beat activists with sharp weapons before being driven off.",
+   "alleged_attacker": "BNP activists (alleged by NCP); Patwary blamed Mirza Abbas, who dismissed the claim",
+   "attacker_party": "BNP",
+   "condition": "Suman injured, admitted to Bangladesh Medical College Hospital",
+   "case_police_action": "Not stated",
+   "sources": "https://www.thedailystar.net/news/national-election-2026/news/ncp-alleges-attack-patwarys-campaign-bnp-activists-4102156",
+   "reliability": "Single outlet; accused denies",
    "date_added": "2026-12-02"
   },
   {
@@ -427,6 +563,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2026-02-21",
+   "name": "Saleh Uddin Sifat",
+   "position": "Joint Member Secretary, NCP",
+   "organisation": "NCP",
+   "district": "Chattogram",
+   "location": "Sitakunda (family home area)",
+   "type": "Death threats",
+   "description": "He said his phone number and family address were leaked online and he was receiving constant death threats and threats against his family; he informed Sitakunda police.",
+   "alleged_attacker": "Awami League supporters (alleged by Sifat)",
+   "attacker_party": "Awami League (alleged)",
+   "condition": "No physical harm",
+   "case_police_action": "Said he would file a case; local police informed",
+   "sources": "https://www.dhakatimes24.com/2026/02/22/402097 | https://www.ittefaq.com.bd/776022/",
+   "reliability": "Multiple outlets (based on his Facebook post)",
+   "date_added": "2026-12-02"
+  },
+  {
    "date": "2026-02-23",
    "name": "Md Ibrahim",
    "position": "Not stated",
@@ -458,6 +611,23 @@
    "case_police_action": "Not stated",
    "sources": "https://www.ittefaq.com.bd/776570 | https://bangla.thedailystar.net/news/bangladesh/politics/news-3902006",
    "reliability": "Multiple outlets; counts differ",
+   "date_added": "2026-12-02"
+  },
+  {
+   "date": "2026-03-02",
+   "name": "Mohammad Yasin Arafat (26)",
+   "position": "NCP leader; Anti-Discrimination Student Movement organiser",
+   "organisation": "NCP",
+   "district": "Noakhali",
+   "location": "Karimpur village, Neazpur union, Sadar upazila",
+   "type": "Physical assault",
+   "description": "He was attacked in the afternoon by a group led by local Chhatra Dal leaders.",
+   "alleged_attacker": "Former union Chhatra Dal secretary Jibon Prokash Taju and vice-president Yasin Raju (alleged)",
+   "attacker_party": "BNP (Chhatra Dal)",
+   "condition": "Seriously injured",
+   "case_police_action": "Written complaint to Sudharam Model police station against 2 named + 10–15 unnamed",
+   "sources": "https://thedailycampus.com/crime-and-discipline/244241",
+   "reliability": "Single outlet",
    "date_added": "2026-12-02"
   },
   {
@@ -665,6 +835,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2026-09-03",
+   "name": "Jatiya Chhatra Shakti & Jatiya Juboshakti leaders (names not published)",
+   "position": "Leaders/activists of NCP affiliates",
+   "organisation": "Jatiya Chhatra Shakti; Jatiya Juboshakti",
+   "district": "Jamalpur",
+   "location": "In front of Deputy Commissioner's office",
+   "type": "Attack on human chain",
+   "description": "A human chain demanding cancellation of 'Rajib Paribahan' bus route permits and road safety was attacked.",
+   "alleged_attacker": "Not stated",
+   "attacker_party": "Not stated",
+   "condition": "At least 5 injured (per organisers)",
+   "case_police_action": "Protesters demanded arrests at SP office; no arrest reported",
+   "sources": "https://www.ittefaq.com.bd/807845 | https://www.itvbd.com/country/mymensingh/274389/",
+   "reliability": "Multiple outlets",
+   "date_added": "2026-12-02"
+  },
+  {
    "date": "2026-09-05",
    "name": "Delwar Hossain",
    "position": "Member, Anwara upazila NCP; former joint coordinator",
@@ -782,6 +969,23 @@
    "sources": "https://dailybanglapost.com/country/64988",
    "reliability": "Single outlet – allegation",
    "date_added": "2026-11-29"
+  },
+  {
+   "date": "2026-10-30",
+   "name": "Rajib Uddin (+ family members)",
+   "position": "NCP leader; UP chairman aspirant (post not stated)",
+   "organisation": "NCP",
+   "district": "Noakhali",
+   "location": "Ward 7, Sukhchar union, Hatiya",
+   "type": "Attack on home (vandalism, looting)",
+   "description": "His house was attacked, vandalised and looted at night after he announced he would run for union parishad chairman; women of the family were beaten.",
+   "alleged_attacker": "Followers of panel chairman Salauddin and Nazim Mollah (alleged by family)",
+   "attacker_party": "Not stated",
+   "condition": "Women family members beaten; property loss claimed ~Tk 38.4 lakh",
+   "case_police_action": "Family held press conference on 9 Nov 2026",
+   "sources": "https://www.risingbd.com/bangladesh/news/670222 | https://nagorik.com/281771/",
+   "reliability": "Multiple outlets",
+   "date_added": "2026-12-02"
   },
   {
    "date": "2026-11-10",

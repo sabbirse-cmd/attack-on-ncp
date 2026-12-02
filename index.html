@@ -4,103 +4,225 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Attacks on NCP Members – Incident Tracker</title>
-<meta name="description" content="A daily-updated record of reported attacks and threats against members of Bangladesh's National Citizen Party (NCP) and its affiliated wings.">
+<meta name="description" content="A twice-daily updated record of reported attacks and threats against members of Bangladesh's National Citizen Party (NCP) and its affiliated wings, with sources.">
 <meta property="og:title" content="Attacks on NCP Members – Incident Tracker">
-<meta property="og:description" content="Daily-updated record of reported attacks and threats against NCP members, with sources.">
+<meta property="og:description" content="Every reported attack and threat against NCP members since 28 February 2025, with news sources. Updated twice a day.">
+<meta name="theme-color" content="#12131a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf9f6;--panel:#fff;--fg:#1d1d1b;--muted:#6b6a65;--line:#e4e2dc;--accent:#b3261e;--bar:#c2410c;--chip:#f1efe9}
-@media (prefers-color-scheme:dark){:root{--bg:#161614;--panel:#1f1f1c;--fg:#ecebe6;--muted:#a3a19a;--line:#33322e;--accent:#f2786f;--bar:#f08a4b;--chip:#2a2a26}}
+:root{
+  --bg:#f5f4f0;--panel:#ffffff;--fg:#17181c;--muted:#686a72;--line:#e3e1da;--soft:#efede7;
+  --hero1:#12131a;--hero2:#2a1214;--accent:#e63946;--accent2:#ff8a5b;
+  --c-bnp:#2f6fde;--c-al:#e07a1f;--c-both:#8a4fd6;--c-jam:#14998a;--c-unk:#9aa0a8;
+  --shadow:0 1px 2px rgba(20,20,30,.05),0 6px 24px rgba(20,20,30,.06);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1014;--panel:#181a20;--fg:#ecedf0;--muted:#9a9ca6;--line:#2a2c34;--soft:#22242b;
+  --c-unk:#6d727c;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 28px rgba(0,0,0,.35);
+}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali","Helvetica Neue",Arial,sans-serif}
-.wrap{max-width:1200px;margin:0 auto;padding:28px 20px 60px}
-h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px}
-.lede{font-size:17px;max-width:75ch;margin:0 0 6px}
-.note{color:var(--muted);font-size:13px;margin:0 0 26px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:26px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
-.card h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
-.big{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-variant-numeric:tabular-nums}
-.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:30px}
-.bar{display:grid;grid-template-columns:minmax(90px,40%) 1fr;align-items:center;gap:10px;margin:6px 0;font-size:13px}
-.bar .lbl{text-align:right;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bar .trk{display:flex;align-items:center;gap:6px}
-.bar .fill{height:16px;background:var(--bar);border-radius:3px;min-width:2px}
-.bar .n{font-variant-numeric:tabular-nums}
-h2{font-size:20px;margin:0 0 10px}
-.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
-select,input[type=search]{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg)}
-input[type=search]{flex:1 1 220px;max-width:340px}
-.count{color:var(--muted);font-size:13px}
-.list{display:grid;gap:12px}
-.inc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
-.inc-top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin-bottom:4px}
-.inc-date{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
-.chip{background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12px;white-space:nowrap}
-.chip.party{color:var(--accent);font-weight:600}
-.inc h4{margin:2px 0 2px;font-size:16px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Inter,"Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 500px at 85% -10%,rgba(230,57,70,.45),transparent 60%),radial-gradient(800px 400px at -10% 120%,rgba(255,138,91,.22),transparent 60%),linear-gradient(160deg,var(--hero1),var(--hero2));padding:30px 0 120px}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,#000 30%,transparent);pointer-events:none}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:46px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;font-size:14px}
+.brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(230,57,70,.7);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(230,57,70,.6)}70%{box-shadow:0 0 0 12px rgba(230,57,70,0)}100%{box-shadow:0 0 0 0 rgba(230,57,70,0)}}
+.live{font-size:12.5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.live b{color:#fff}
+.hero h1{position:relative;z-index:1;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(34px,6vw,64px);line-height:1.02;letter-spacing:-.02em;margin:0 0 18px;max-width:16ch}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{position:relative;z-index:1;font-size:clamp(16px,2vw,19px);max-width:62ch;color:rgba(255,255,255,.82);margin:0}
+.lede b{color:#fff}
+
+/* STATS */
+.stats{position:relative;z-index:2;margin-top:-86px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--panel);border-radius:16px;padding:20px 20px 18px;box-shadow:var(--shadow);border:1px solid var(--line);min-width:0}
+.stat .k{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:44px;font-weight:700;line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
+.stat .s{font-size:13px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat.hl{background:linear-gradient(150deg,var(--accent),#b51f2c);color:#fff;border:none}
+.stat.hl .k,.stat.hl .s{color:rgba(255,255,255,.85)}
+@media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* SECTIONS */
+section{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h h2{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:26px;margin:0;letter-spacing:-.01em}
+.sec-h p{margin:0;color:var(--muted);font-size:13.5px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.panel h3{margin:0 0 4px;font-size:15px}
+.panel .sub{margin:0 0 14px;color:var(--muted);font-size:13px}
+
+/* LEGEND */
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12.5px;color:var(--muted);margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.legend span.off{opacity:.35}
+
+/* TIMELINE CHART */
+#timeline svg{width:100%;height:auto;display:block}
+#timeline .axis{fill:var(--muted);font-size:10.5px}
+#timeline .grid{stroke:var(--line)}
+.tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12.5px;padding:8px 10px;border-radius:8px;box-shadow:var(--shadow);opacity:0;transition:opacity .12s;z-index:50;max-width:240px}
+
+/* PARTY STACK */
+.stack{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--soft);margin:6px 0 16px}
+.stack div{height:100%}
+.prow{display:grid;grid-template-columns:14px 1fr auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px;cursor:pointer}
+.prow:first-of-type{border-top:none}
+.prow i{width:12px;height:12px;border-radius:3px}
+.prow .n{font-weight:700;font-variant-numeric:tabular-nums}
+.prow .p{color:var(--muted);font-size:12.5px;width:42px;text-align:right;font-variant-numeric:tabular-nums}
+.prow:hover{background:var(--soft)}
+
+/* DISTRICTS */
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
+.dcell{position:relative;overflow:hidden;border-radius:8px;padding:6px 10px;display:flex;align-items:baseline;gap:8px;background:var(--soft);cursor:pointer;border:1px solid transparent;transition:transform .12s,border-color .12s}
+.dcell:hover{transform:translateY(-1px);border-color:var(--accent)}
+.dcell .fillbg{position:absolute;inset:0;background:var(--accent);opacity:.12;transform-origin:left;pointer-events:none}
+.dcell b{position:relative;font-size:17px;min-width:1.4em;font-family:Fraunces,Georgia,serif;font-variant-numeric:tabular-nums}
+.dcell span{position:relative;min-width:0;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* FILTERS */
+.filters{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:12px 0;margin-bottom:4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.filters select,.filters input{font:inherit;font-size:14px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg)}
+.filters input{flex:1 1 240px;max-width:380px;padding-left:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23888' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:11px center}
+.filters button{font:inherit;font-size:13px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.count{color:var(--muted);font-size:13px;margin-left:auto}
+
+/* INCIDENT FEED */
+.month{margin:26px 0 10px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.month::after{content:"";flex:1;height:1px;background:var(--line)}
+.month small{font-weight:500;letter-spacing:0;text-transform:none}
+.feed{display:grid;gap:12px}
+.inc{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px 22px;box-shadow:var(--shadow);overflow:hidden}
+.inc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--pc,var(--c-unk))}
+.inc-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.date{font-weight:700;font-size:13px;font-variant-numeric:tabular-nums;margin-right:4px}
+.chip{display:inline-flex;align-items:center;gap:5px;background:var(--soft);border-radius:999px;padding:2px 10px;font-size:12px;white-space:nowrap}
+.chip.party{background:color-mix(in srgb,var(--pc) 14%,transparent);color:var(--pc);font-weight:600}
+.chip.loc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--muted)}
+.inc h4{margin:2px 0 1px;font-size:17px;line-height:1.3}
 .pos{color:var(--muted);font-size:13px;margin:0 0 8px}
-.inc p{margin:0 0 8px}
-.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;font-size:13px}
+.inc p.desc{margin:0 0 6px}
+.more{border:none;background:none;padding:0;font:inherit;font-size:13px;color:var(--accent);cursor:pointer;font-weight:600}
+.kv{display:none;grid-template-columns:160px 1fr;gap:5px 14px;font-size:13.5px;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.inc.open .kv{display:grid}
 .kv dt{color:var(--muted)}
 .kv dd{margin:0}
-.src a{color:inherit;margin-right:10px;white-space:nowrap}
+.src a{display:inline-block;margin:0 6px 4px 0;padding:2px 9px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:12.5px}
+.src a:hover{border-color:var(--accent);color:var(--accent)}
 @media (max-width:560px){.kv{grid-template-columns:1fr}.kv dt{margin-top:6px}}
-details{margin-top:34px;color:var(--muted);font-size:13px}
-details summary{cursor:pointer;color:var(--fg);font-weight:600}
-footer{margin-top:28px;color:var(--muted);font-size:12px}
-.err{color:var(--accent)}
-.skel{display:inline-block;min-width:2ch;background:var(--chip);border-radius:4px;color:transparent}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+
+/* METHOD + FOOTER */
+details.method{margin-top:40px}
+details.method summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px}
+details.method summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--soft);font-weight:700}
+details.method[open] summary::before{content:"–"}
+details.method ul{color:var(--muted);font-size:14px;padding-left:20px}
+footer{margin:40px 0 50px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.err{color:var(--accent);font-weight:600}
+.skel{display:inline-block;min-width:3ch;border-radius:6px;background:rgba(255,255,255,.12);color:transparent}
+.totop{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border-radius:50%;border:none;background:var(--fg);color:var(--bg);font-size:18px;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:.85;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<h1>Attacks on NCP Members – Incident Tracker</h1>
-<p class="lede" id="lede"><span class="skel">Loading…</span></p>
-<p class="note">Last updated <b id="updated">…</b>. Updated every day from Bangladeshi newspapers and public Facebook posts. Attackers are listed as alleged in the reports; denials and police versions are shown where reported.</p>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span>NCP ATTACK TRACKER</div>
+      <div class="live">Last updated <b id="updated">…</b> · refreshes 8 AM &amp; 8 PM (Bangladesh time)</div>
+    </div>
+    <h1>Attacks on <em>NCP members</em>, documented.</h1>
+    <p class="lede" id="lede"><span class="skel">Loading the latest record…</span></p>
+  </div>
 </header>
 
-<section class="tiles">
-<div class="card"><h3>Incidents recorded</h3><div class="big" id="t-total">–</div></div>
-<div class="card"><h3>Districts affected (in Bangladesh)</h3><div class="big" id="t-districts">–</div></div>
-<div class="card"><h3>Homes or offices set on fire</h3><div class="big" id="t-arson">–</div></div>
-<div class="card"><h3>Most recent incident</h3><div class="big" id="t-latest">–</div></div>
-</section>
+<main class="wrap">
+  <div class="stats">
+    <div class="stat hl"><div class="k">Incidents recorded</div><div class="v" id="s-total">–</div><div class="s" id="s-since">since 28 Feb 2025</div></div>
+    <div class="stat"><div class="k">Districts affected</div><div class="v" id="s-dist">–</div><div class="s" id="s-abroad">in Bangladesh</div></div>
+    <div class="stat"><div class="k">Last 30 days</div><div class="v" id="s-30">–</div><div class="s" id="s-30s">incidents</div></div>
+    <div class="stat"><div class="k">Arson &amp; bomb attacks</div><div class="v" id="s-arson">–</div><div class="s">on homes and offices</div></div>
+  </div>
 
-<section class="charts">
-<div class="card"><h3>Who is alleged to be behind the attacks</h3><div id="c-party"></div></div>
-<div class="card"><h3>Where the incidents happened</h3><div id="c-district"></div></div>
-<div class="card"><h3>Incidents by month</h3><div id="c-month"></div></div>
-</section>
+  <section>
+    <div class="sec-h"><h2>Month by month</h2><p>Each bar is one month, coloured by who is alleged to be behind the attacks. Hover for details.</p></div>
+    <div class="panel"><div id="timeline"></div><div class="legend" id="legend"></div></div>
+  </section>
 
-<section>
-<h2>All incidents</h2>
-<div class="filters">
-<select id="f-party" aria-label="Alleged attacker"><option value="">All alleged attackers</option></select>
-<select id="f-district" aria-label="District"><option value="">All districts</option></select>
-<input id="f-q" type="search" placeholder="Search name, place, description…" aria-label="Search incidents">
-<span class="count" id="count"></span>
-</div>
-<div class="list" id="list"></div>
-</section>
+  <section class="grid2">
+    <div class="panel">
+      <h3>Who is alleged to be behind the attacks</h3>
+      <p class="sub">As alleged by victims, the NCP or reports — not findings of guilt. Click a row to filter.</p>
+      <div class="stack" id="stack"></div>
+      <div id="parties"></div>
+    </div>
+    <div class="panel">
+      <h3>Where they happened</h3>
+      <p class="sub">Incidents per district. Click a district to filter.</p>
+      <div class="dgrid" id="districts"></div>
+    </div>
+  </section>
 
-<details>
-<summary>How this tracker is compiled</summary>
-<ul>
-<li>Coverage starts on 28 February 2025, when NCP was founded. Each day the latest Bangla and English news (Prothom Alo, The Daily Star, TBS, Jugantor, Ajker Patrika, Bhorer Kagoj, Amar Desh, bdnews24, Dhaka Tribune, New Age and others) and public Facebook posts are checked for new incidents.</li>
-<li>Included: physical and armed attacks, abductions and beatings, arson or petrol bombs on homes and party offices, and credible death threats against members of the NCP and its wings (Jatiya Chhatra Shakti, Jatiya Juboshakti, Jatiya Swechchhasebak Shakti, diaspora units).</li>
-<li>The attacker and party are as alleged by the victim, the NCP or the report. They are not findings of guilt. Where the accused deny it, or police give a different account, that is noted.</li>
-<li>District counts cover Bangladesh only; incidents abroad are listed as “Abroad”. Any mention of BNP, Chhatra Dal or Jubo Dal counts as BNP; Awami League includes suspected cases; incidents naming both are shown separately.</li>
-<li>A few older entries come only from a newspaper's summary list and are marked “Listed in summary only – details not verified”. Mutual clashes where both sides attacked, and incidents involving only Anti-Discrimination Student Movement members, are not included.</li>
-<li>Existing entries are updated when new facts appear (arrests, cases filed, change in condition). The full data is available as <a href="data.json">data.json</a>.</li>
-</ul>
-</details>
-<footer>Each incident links to the news reports it is based on.</footer>
-</div>
+  <section id="incidents">
+    <div class="sec-h"><h2>Every incident</h2><p>Newest first. Open a card for the attacker, condition, police action and sources.</p></div>
+    <div class="filters">
+      <input id="f-q" type="search" placeholder="Search name, place, description…" aria-label="Search incidents">
+      <select id="f-party" aria-label="Alleged attacker"><option value="">All alleged attackers</option></select>
+      <select id="f-district" aria-label="District"><option value="">All districts</option></select>
+      <select id="f-year" aria-label="Year"><option value="">All years</option></select>
+      <button id="f-reset" type="button">Reset</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="feed"></div>
+  </section>
+
+  <details class="method">
+    <summary>How this tracker is compiled</summary>
+    <ul>
+      <li>Coverage starts on 28 February 2025, when NCP was founded. Twice a day (8 AM and 8 PM Bangladesh time) the latest Bangla and English news — Prothom Alo, The Daily Star, TBS, Jugantor, Ajker Patrika, Kaler Kantho, Samakal, Amar Desh, bdnews24, Dhaka Tribune, New Age and others — and public Facebook posts are checked for new incidents.</li>
+      <li>Included: physical and armed attacks, abductions and beatings, arson or bombs on homes and party offices, and credible death threats against members of the NCP and its wings (Jatiya Chhatra Shakti, Jatiya Juboshakti, Jatiya Shramik Shakti, diaspora units).</li>
+      <li>The attacker and party are as alleged by the victim, the NCP or the report. They are not findings of guilt. Where the accused deny it, or police give a different account, that is noted on the card.</li>
+      <li>District counts cover Bangladesh only; incidents abroad are grouped as “Abroad”. Any mention of BNP, Chhatra Dal, Jubo Dal or Swechchhasebak Dal counts as BNP; Awami League includes suspected cases; incidents naming both are shown separately.</li>
+      <li>A few older entries come only from a newspaper's summary list and are marked “Listed in summary only – details not verified”. Mutual clashes where both sides attacked, clashes between NCP factions, and incidents involving only Anti-Discrimination Student Movement members or expelled NCP members are not included.</li>
+      <li>Existing entries are updated when new facts appear (arrests, cases filed, change in condition). The full data is available as <a href="data.json">data.json</a>.</li>
+    </ul>
+  </details>
+
+  <footer><span>Each incident links to the news reports it is based on.</span><span id="foot-count"></span></footer>
+</main>
+
+<div class="tip" id="tip"></div>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
 
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const FULLM = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const GROUPS = [
+    ['BNP or its wings', 'var(--c-bnp)'],
+    ['Awami League', 'var(--c-al)'],
+    ['BNP + Awami League', 'var(--c-both)'],
+    ['Jamaat / Shibir', 'var(--c-jam)'],
+    ['Unknown / not stated', 'var(--c-unk)']
+  ];
+  const COLOR = Object.fromEntries(GROUPS);
   const fmtDate = (s) => {
     if (!s) return '–';
     const d = new Date(s + 'T00:00:00Z');
@@ -116,71 +238,178 @@ footer{margin-top:28px;color:var(--muted);font-size:12px}
     if (bnp) return 'BNP or its wings';
     if (al) return 'Awami League';
     if (jam) return 'Jamaat / Shibir';
-    return 'Unknown';
+    return 'Unknown / not stated';
   };
   const distOf = (r) => /^Abroad/i.test(r.district || '') ? 'Abroad' : (r.district || 'Not stated');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const count = (rows, fn) => { const m = {}; rows.forEach((r) => { const k = fn(r); m[k] = (m[k] || 0) + 1; }); return m; };
 
-  function bars(container, entries) {
-    container.replaceChildren();
-    const max = Math.max(1, ...entries.map((e) => e[1]));
-    entries.forEach(([label, n]) => {
-      const row = el('div', 'bar');
-      const l = el('div', 'lbl', label); l.title = label;
-      const trk = el('div', 'trk');
-      const f = el('div', 'fill'); f.style.width = (n / max * 85) + '%';
-      trk.append(f, el('span', 'n', String(n)));
-      row.append(l, trk);
-      container.appendChild(row);
+  let all = [];
+  const state = {party: '', district: '', year: '', q: ''};
+  const hidden = new Set();
+
+  /* ---------- timeline (stacked monthly columns) ---------- */
+  function drawTimeline() {
+    const box = $('timeline'); box.replaceChildren();
+    const start = new Date(Date.UTC(2025, 1, 1));
+    const last = all.reduce((m, r) => (r.date > m ? r.date : m), '2025-02-01');
+    const end = new Date(Date.UTC(+last.slice(0, 4), +last.slice(5, 7) - 1, 1));
+    const months = [];
+    for (let d = new Date(start); d <= end; d.setUTCMonth(d.getUTCMonth() + 1)) months.push(d.toISOString().slice(0, 7));
+    const data = months.map((m) => {
+      const rows = all.filter((r) => (r.date || '').startsWith(m));
+      const by = {}; GROUPS.forEach(([g]) => by[g] = 0);
+      rows.forEach((r) => by[group(r)]++);
+      return {m, rows, by};
+    });
+    const vis = (d) => GROUPS.reduce((s, [g]) => s + (hidden.has(g) ? 0 : d.by[g]), 0);
+    const max = Math.max(4, ...data.map(vis));
+    const step = max > 12 ? 5 : max > 6 ? 2 : 1;
+    const top = Math.ceil(max / step) * step;
+    const W = 1000, H = 300, L = 30, R = 8, T = 10, B = 40;
+    const cw = (W - L - R) / data.length, bw = Math.max(4, cw * 0.68);
+    const y = (v) => T + (H - T - B) * (1 - v / top);
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Incidents per month since February 2025');
+    const mk = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    for (let v = 0; v <= top; v += step) {
+      svg.appendChild(mk('line', {x1: L, x2: W - R, y1: y(v), y2: y(v), class: 'grid', 'stroke-dasharray': v ? '3 4' : ''}));
+      const t = mk('text', {x: L - 8, y: y(v) + 3.5, 'text-anchor': 'end', class: 'axis'}); t.textContent = v; svg.appendChild(t);
+    }
+    const tip = $('tip');
+    data.forEach((d, i) => {
+      const x = L + i * cw + (cw - bw) / 2;
+      let acc = 0;
+      const g = mk('g', {});
+      GROUPS.forEach(([name, col]) => {
+        if (hidden.has(name) || !d.by[name]) return;
+        const h = y(acc) - y(acc + d.by[name]);
+        g.appendChild(mk('rect', {x, y: y(acc + d.by[name]), width: bw, height: Math.max(0, h - 1.5), rx: 2.5, fill: col}));
+        acc += d.by[name];
+      });
+      const hit = mk('rect', {x: L + i * cw, y: T, width: cw, height: H - T - B, fill: 'transparent', style: 'cursor:pointer'});
+      hit.addEventListener('mousemove', (e) => {
+        const lines = GROUPS.filter(([gname]) => d.by[gname]).map(([gname]) => `${gname}: ${d.by[gname]}`);
+        tip.replaceChildren(el('b', null, `${FULLM[+d.m.slice(5) - 1]} ${d.m.slice(0, 4)} — ${d.rows.length} incident${d.rows.length === 1 ? '' : 's'}`));
+        lines.forEach((l) => { tip.appendChild(document.createElement('br')); tip.appendChild(document.createTextNode(l)); });
+        tip.style.left = Math.min(e.clientX + 14, innerWidth - 250) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; tip.style.opacity = 1;
+      });
+      hit.addEventListener('mouseleave', () => { tip.style.opacity = 0; });
+      hit.addEventListener('click', () => { state.year = d.m.slice(0, 4); $('f-year').value = state.year; $('f-q').value = ''; state.q = ''; renderFeed(d.m); });
+      g.appendChild(hit);
+      svg.appendChild(g);
+      if (d.m.endsWith('-01') || d.m.endsWith('-04') || d.m.endsWith('-07') || d.m.endsWith('-10') || i === 0) {
+        const t = mk('text', {x: L + i * cw + cw / 2, y: H - B + 16, 'text-anchor': 'middle', class: 'axis'});
+        t.textContent = MONTHS[+d.m.slice(5) - 1]; svg.appendChild(t);
+        if (d.m.endsWith('-01') || i === 0) {
+          const ty = mk('text', {x: L + i * cw + cw / 2, y: H - B + 30, 'text-anchor': 'middle', class: 'axis', 'font-weight': '700'});
+          ty.textContent = d.m.slice(0, 4); svg.appendChild(ty);
+        }
+      }
+    });
+    box.appendChild(svg);
+  }
+
+  function drawLegend() {
+    const lg = $('legend'); lg.replaceChildren();
+    GROUPS.forEach(([g, c]) => {
+      const s = el('span', hidden.has(g) ? 'off' : ''); const i = el('i'); i.style.background = c;
+      s.append(i, g); s.title = 'Show / hide';
+      s.onclick = () => { hidden.has(g) ? hidden.delete(g) : hidden.add(g); drawLegend(); drawTimeline(); };
+      lg.appendChild(s);
     });
   }
 
-  let all = [];
-  const state = {party: '', district: '', q: ''};
+  /* ---------- party + district panels ---------- */
+  function drawParties() {
+    const by = count(all, group);
+    const rows = GROUPS.filter(([g]) => by[g]).map(([g, c]) => [g, c, by[g]]).sort((a, b) => b[2] - a[2]);
+    const st = $('stack'); st.replaceChildren();
+    const pr = $('parties'); pr.replaceChildren();
+    rows.forEach(([g, c, n]) => {
+      const seg = el('div'); seg.style.width = (n / all.length * 100) + '%'; seg.style.background = c; seg.title = `${g}: ${n}`; st.appendChild(seg);
+      const r = el('div', 'prow'); const i = el('i'); i.style.background = c;
+      r.append(i, el('span', null, g), el('span', 'n', String(n)), el('span', 'p', Math.round(n / all.length * 100) + '%'));
+      r.onclick = () => { state.party = g; $('f-party').value = g; renderFeed(); scrollToFeed(); };
+      pr.appendChild(r);
+    });
+  }
+  function drawDistricts() {
+    const by = Object.entries(count(all, distOf)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const max = by.length ? by[0][1] : 1;
+    const box = $('districts'); box.replaceChildren();
+    by.forEach(([d, n]) => {
+      const c = el('div', 'dcell'); const f = el('div', 'fillbg'); f.style.transform = `scaleX(${n / max})`;
+      c.append(f, el('b', null, String(n)), el('span', null, d)); c.title = `${d}: ${n}`;
+      c.onclick = () => { state.district = d; $('f-district').value = d; renderFeed(); scrollToFeed(); };
+      box.appendChild(c);
+    });
+  }
+  const scrollToFeed = () => $('incidents').scrollIntoView({behavior: 'smooth'});
 
-  function renderList() {
+  /* ---------- feed ---------- */
+  function card(r) {
+    const c = el('article', 'inc'); c.style.setProperty('--pc', COLOR[group(r)]);
+    const top = el('div', 'inc-top');
+    top.append(el('span', 'date', fmtDate(r.date)), el('span', 'chip loc', r.district || 'Not stated'));
+    if (r.type) top.append(el('span', 'chip', r.type));
+    top.append(el('span', 'chip party', r.attacker_party || 'Not stated'));
+    c.append(top, el('h4', null, r.name || ''));
+    if (r.position) c.append(el('div', 'pos', r.position));
+    c.append(el('p', 'desc', r.description || ''));
+    const btn = el('button', 'more', 'Details & sources ▾'); btn.type = 'button';
+    btn.onclick = () => { c.classList.toggle('open'); btn.textContent = c.classList.contains('open') ? 'Hide details ▴' : 'Details & sources ▾'; };
+    c.append(btn);
+    const dl = el('dl', 'kv');
+    [['Alleged attacker', r.alleged_attacker], ['Condition', r.condition], ['Case / police action', r.case_police_action], ['Location', r.location], ['Organisation', r.organisation], ['Reliability', r.reliability]].forEach(([k, v]) => {
+      if (v) dl.append(el('dt', null, k), el('dd', null, v));
+    });
+    const srcs = (r.sources || '').split('|').map((s) => s.trim()).filter(Boolean);
+    if (srcs.length) {
+      const dd = el('dd', 'src');
+      srcs.forEach((u) => {
+        if (/^https?:\/\//i.test(u)) {
+          let host = u; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+          const a = el('a', null, host + ' ↗'); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; dd.appendChild(a);
+        } else dd.appendChild(el('span', null, u + ' '));
+      });
+      dl.append(el('dt', null, 'Sources'), dd);
+    }
+    c.append(dl);
+    return c;
+  }
+
+  function renderFeed(jumpMonth) {
     const rows = all.filter((r) => {
       if (state.party && group(r) !== state.party) return false;
       if (state.district && distOf(r) !== state.district) return false;
+      if (state.year && !(r.date || '').startsWith(state.year)) return false;
       if (state.q) {
-        const hay = [r.name, r.position, r.district, r.location, r.type, r.description, r.alleged_attacker, r.attacker_party, r.condition].join(' ').toLowerCase();
+        const hay = [r.name, r.position, r.organisation, r.district, r.location, r.type, r.description, r.alleged_attacker, r.attacker_party, r.condition].join(' ').toLowerCase();
         if (!hay.includes(state.q)) return false;
       }
       return true;
     });
-    $('count').textContent = 'Showing ' + rows.length + ' of ' + all.length;
-    const list = $('list');
-    list.replaceChildren();
-    if (!rows.length) { list.appendChild(el('p', 'count', 'No incidents match these filters.')); return; }
+    $('count').textContent = `Showing ${rows.length} of ${all.length}`;
+    const feed = $('feed'); feed.replaceChildren();
+    if (!rows.length) { feed.appendChild(el('p', 'empty', 'No incidents match these filters.')); return; }
+    let cur = '', wrap = null, anchor = null;
+    const perMonth = count(rows, (r) => (r.date || '').slice(0, 7));
     rows.forEach((r) => {
-      const c = el('article', 'inc');
-      const top = el('div', 'inc-top');
-      top.append(el('span', 'inc-date', fmtDate(r.date)), el('span', 'chip', r.district || 'Not stated'), el('span', 'chip', r.type || ''), el('span', 'chip party', r.attacker_party || 'Not stated'));
-      c.appendChild(top);
-      c.appendChild(el('h4', null, r.name || ''));
-      c.appendChild(el('div', 'pos', r.position || ''));
-      c.appendChild(el('p', null, r.description || ''));
-      const dl = el('dl', 'kv');
-      [['Alleged attacker', r.alleged_attacker], ['Condition', r.condition], ['Case / police action', r.case_police_action], ['Location', r.location], ['Reliability', r.reliability]].forEach(([k, v]) => {
-        if (!v) return;
-        dl.append(el('dt', null, k), el('dd', null, v));
-      });
-      const srcs = (r.sources || '').split('|').map((s) => s.trim()).filter(Boolean);
-      if (srcs.length) {
-        const dd = el('dd', 'src');
-        srcs.forEach((u) => {
-          if (/^https?:\/\//i.test(u)) {
-            const a = el('a', null, (() => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } })());
-            a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
-            dd.appendChild(a);
-          } else dd.appendChild(el('span', null, u));
-        });
-        dl.append(el('dt', null, 'Sources'), dd);
+      const m = (r.date || '').slice(0, 7);
+      if (m !== cur) {
+        cur = m;
+        const h = el('div', 'month', `${FULLM[+m.slice(5) - 1]} ${m.slice(0, 4)}`);
+        h.id = 'm-' + m; h.append(el('small', null, `${perMonth[m]} incident${perMonth[m] === 1 ? '' : 's'}`));
+        feed.appendChild(h);
+        if (m === jumpMonth) anchor = h;
+        wrap = el('div', 'feed'); feed.appendChild(wrap);
       }
-      c.appendChild(dl);
-      list.appendChild(c);
+      wrap.appendChild(card(r));
     });
+    if (jumpMonth) (anchor || $('incidents')).scrollIntoView({behavior: 'smooth', block: 'start'});
   }
 
   fetch('data.json?v=' + Date.now(), {cache: 'no-store'})
@@ -189,32 +418,38 @@ footer{margin-top:28px;color:var(--muted);font-size:12px}
       all = (d.incidents || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.name || '').localeCompare(b.name || ''));
       $('updated').textContent = fmtDate(d.last_updated);
       const districts = new Set(all.map((r) => r.district).filter((x) => x && !/^Abroad/i.test(x) && x !== 'Not stated'));
-      const arson = all.filter((r) => /arson|fire|petrol/i.test(r.type || '')).length;
+      const abroad = all.filter((r) => /^Abroad/i.test(r.district || '')).length;
+      const arson = all.filter((r) => /arson|fire|petrol|bomb|cocktail/i.test(r.type || '')).length;
+      const ref = new Date((d.last_updated || all[0].date) + 'T00:00:00Z'); ref.setUTCDate(ref.getUTCDate() - 30);
+      const last30 = all.filter((r) => r.date >= ref.toISOString().slice(0, 10)).length;
+      $('s-total').textContent = all.length;
+      $('s-dist').textContent = districts.size;
+      $('s-abroad').textContent = abroad ? `in Bangladesh · plus ${abroad} abroad` : 'in Bangladesh';
+      $('s-30').textContent = last30;
+      $('s-arson').textContent = arson;
+      $('foot-count').textContent = `${all.length} incidents · data updated ${fmtDate(d.last_updated)}`;
       const latest = all[0];
-      $('t-total').textContent = all.length;
-      $('t-districts').textContent = districts.size;
-      $('t-arson').textContent = arson;
-      $('t-latest').textContent = latest ? fmtDate(latest.date) : '–';
       const lede = $('lede'); lede.replaceChildren();
-      lede.append(el('b', null, String(all.length)), ' attacks or threats against members of the National Citizen Party and its affiliated wings have been recorded since the party was founded on 28 February 2025, across ', el('b', null, String(districts.size)), ' districts of Bangladesh.');
-      if (latest) lede.append(' The most recent was on ', el('b', null, fmtDate(latest.date)), ', involving ', el('b', null, latest.name), ' in ', el('b', null, latest.district), '.');
+      lede.append('Since the party was founded on 28 February 2025, ', el('b', null, String(all.length)), ' attacks and threats against members of the National Citizen Party and its wings have been reported across ', el('b', null, String(districts.size)), ' districts.');
+      if (latest) lede.append(' The latest, on ', el('b', null, fmtDate(latest.date)), ', involved ', el('b', null, latest.name), ' in ', el('b', null, latest.district), '.');
 
-      const byParty = Object.entries(count(all, group)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      const byDist = Object.entries(count(all, distOf)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      const names = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-      const byMonth = Object.entries(count(all, (r) => (r.date || '').slice(0, 7))).filter(([k]) => k).sort((a, b) => a[0].localeCompare(b[0])).map(([k, n]) => [names[+k.slice(5, 7) - 1] + ' ' + k.slice(0, 4), n]);
-      bars($('c-party'), byParty); bars($('c-district'), byDist); bars($('c-month'), byMonth);
-
-      byParty.forEach(([p]) => $('f-party').appendChild(new Option(p, p)));
-      byDist.forEach(([p]) => $('f-district').appendChild(new Option(p, p)));
-      $('f-party').onchange = (e) => { state.party = e.target.value; renderList(); };
-      $('f-district').onchange = (e) => { state.district = e.target.value; renderList(); };
-      $('f-q').oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); renderList(); };
-      renderList();
+      drawLegend(); drawTimeline(); drawParties(); drawDistricts();
+      const byParty = count(all, group);
+      GROUPS.filter(([g]) => byParty[g]).forEach(([g]) => $('f-party').appendChild(new Option(g, g)));
+      Object.keys(count(all, distOf)).sort().forEach((p) => $('f-district').appendChild(new Option(p, p)));
+      [...new Set(all.map((r) => (r.date || '').slice(0, 4)))].sort().reverse().forEach((y) => $('f-year').appendChild(new Option(y, y)));
+      $('f-party').onchange = (e) => { state.party = e.target.value; renderFeed(); };
+      $('f-district').onchange = (e) => { state.district = e.target.value; renderFeed(); };
+      $('f-year').onchange = (e) => { state.year = e.target.value; renderFeed(); };
+      $('f-q').oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); renderFeed(); };
+      $('f-reset').onclick = () => { Object.assign(state, {party: '', district: '', year: '', q: ''}); ['f-party', 'f-district', 'f-year', 'f-q'].forEach((id) => $(id).value = ''); renderFeed(); };
+      renderFeed();
     })
-    .catch((e) => {
-      $('lede').replaceChildren(el('span', 'err', 'The incident list could not be loaded. Please try again later.'));
-    });
+    .catch(() => { $('lede').replaceChildren(el('span', 'err', 'The incident list could not be loaded. Please try again later.')); });
+
+  const tt = $('totop');
+  addEventListener('scroll', () => tt.classList.toggle('show', scrollY > 900), {passive: true});
+  tt.onclick = () => scrollTo({top: 0, behavior: 'smooth'});
 })();
 </script>
 </body>
