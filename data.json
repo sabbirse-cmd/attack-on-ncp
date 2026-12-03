@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "incidents": [
   {
    "date": "2025-03-24",
@@ -495,6 +495,23 @@
    "date_added": "2026-12-02"
   },
   {
+   "date": "2026-02-02",
+   "name": "Zainal Abedin Shishir (Joynal Abedin Shishir)",
+   "position": "Joint Member Secretary, NCP",
+   "organisation": "NCP",
+   "district": "Dhaka",
+   "location": "Home – Hatirjheel police station area",
+   "type": "Death threat",
+   "description": "He received repeated WhatsApp calls and messages from an unknown foreign number threatening to shoot him before the election and leave his body on the road; he made it public on Facebook and filed a GD.",
+   "alleged_attacker": "Unidentified caller (identified himself as 'Hosain Jahid', per Sobar Desh)",
+   "attacker_party": "Unknown",
+   "condition": "No physical harm",
+   "case_police_action": "GD filed at Hatirjheel PS on the night of 2 Feb 2026; no further police action reported",
+   "sources": "https://www.ekushey-tv.com/politics-news/1360873111111171220 | https://www.sobardeshbd.com/social-media/news/9310",
+   "reliability": "Multiple outlets (based on his Facebook post); late addition (missed in earlier runs)",
+   "date_added": "2026-12-03"
+  },
+  {
    "date": "2026-02-09",
    "name": "Suman (+ activists at Nasiruddin Patwary's campaign office)",
    "position": "NCP activist (Dhaka-8 campaign)",
@@ -761,8 +778,8 @@
    "alleged_attacker": "BNP and Chhatra Dal activists (alleged); district Chhatra Dal president denies",
    "attacker_party": "BNP (Chhatra Dal)",
    "condition": "10–20 injured; district member secretary's arm broken; Sarjis and Patwary hurt",
-   "case_police_action": "NCP filed police complaint",
-   "sources": "https://bangla.thedailystar.net/news/bangladesh/politics/news-3947106 | https://www.jugantor.com/tp-lastpage/1133029 | https://www.ittefaq.com.bd/800974",
+   "case_police_action": "NCP filed police complaint; a case was filed on 29 Jul naming 11 people and about 100 unidentified (updated 2026-12-02)",
+   "sources": "https://bangla.thedailystar.net/news/bangladesh/politics/news-3947106 | https://www.jugantor.com/tp-lastpage/1133029 | https://www.ittefaq.com.bd/800974 | https://www.amarsangbad.com/politics/news/354991",
    "reliability": "Multiple outlets",
    "date_added": "2026-12-02"
   },
@@ -914,8 +931,8 @@
    "alleged_attacker": "Local BNP men led by Halim Azad (Organising Secretary, Baktaboli Union BNP) – he denies it",
    "attacker_party": "BNP",
    "condition": "Seriously injured – head wound; treated at Narayanganj 300-bed Hospital. 3 others hurt.",
-   "case_police_action": "BNP denies; no arrest reported",
-   "sources": "https://www.thedailystar.net/news/politics/news/ncp-leader-attacked-bnp-men-nganj-bnp-denies-allegations-4285366 | https://www.tbsnews.net/bangladesh/ncp-leader-allegedly-attacked-narayanganj-over-protest-against-illegal-soil-excavation",
+   "case_police_action": "BNP denies; attempted-murder case filed at Fatullah Model PS on 29 Sep 2026 by Md Hasan (organising secretary, Narayanganj district Juboshakti) against 16 named – incl. union BNP organising secretary Halim Azad – and 10–12 unidentified; no arrest as of filing (updated 2026-12-03)",
+   "sources": "https://www.thedailystar.net/news/politics/news/ncp-leader-attacked-bnp-men-nganj-bnp-denies-allegations-4285366 | https://www.tbsnews.net/bangladesh/ncp-leader-allegedly-attacked-narayanganj-over-protest-against-illegal-soil-excavation | https://www.narayanganjtimes.com/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE/37993",
    "reliability": "Multiple outlets",
    "date_added": "2026-11-29"
   },
@@ -1029,12 +1046,12 @@
    "district": "Not stated",
    "location": "Phone / WhatsApp; one call received in Parliament (15 Nov); another at Tejgaon PS (16 Nov)",
    "type": "Death threats",
-   "description": "Received death threats by phone and WhatsApp for seven consecutive days; told to leave the country 'if you care about your family'. Threatened again by phone while at Tejgaon Police Station on 16 Nov.",
+   "description": "Received death threats by phone and WhatsApp for seven consecutive days; told to leave the country 'if you care about your family'. Threatened again by phone while at Tejgaon Police Station on 16 Nov. She said the threats included rape threats.",
    "alleged_attacker": "Unidentified caller(s)",
    "attacker_party": "Unknown",
    "condition": "No physical harm",
-   "case_police_action": "Went to Tejgaon PS on 16 Nov to lodge a complaint about the threats; received another death-threat call from a Bangladeshi number while there (per NCP media editor Yasir Arafat) (updated 2026-11-29)",
-   "sources": "https://en.prothomalo.com/bangladesh/tb484923n6 | https://www.mzamin.com/article/60250 | https://dhakamail.com/politics/343355",
+   "case_police_action": "Went to Tejgaon PS on 16 Nov to lodge a complaint about the threats; received another death-threat call from a Bangladeshi number while there (per NCP media editor Yasir Arafat); filed a GD at Tejgaon PS on 16 Nov over death and rape threats, which she said came from several numbers she described as India-based (updated 2026-12-02)",
+   "sources": "https://en.prothomalo.com/bangladesh/tb484923n6 | https://www.mzamin.com/article/60250 | https://dhakamail.com/politics/343355 | https://unb.com.bd/category/Bangladesh/ncp-leader-mitu-files-gd-over-death-rape-threats/200489",
    "reliability": "Multiple outlets",
    "date_added": "2026-11-29"
   },
