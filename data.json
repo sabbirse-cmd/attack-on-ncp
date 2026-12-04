@@ -1,6 +1,23 @@
 {
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "incidents": [
+  {
+   "date": "2025-03-23",
+   "name": "Khokon Howlader",
+   "position": "Member, NCP representative committee (Bhola)",
+   "organisation": "NCP",
+   "district": "Bhola",
+   "location": "Taken from Laxmohon Model Mosque area; beaten in a garden on College Road",
+   "type": "Abduction and beating",
+   "description": "Allegedly picked up near a mosque on a Sunday afternoon and beaten in a garden on College Road; his phone and a bag of groceries were taken. Relatives rescued him.",
+   "alleged_attacker": "Unidentified; victim blames BNP. Upazila BNP member secretary Shafiqul Islam Babul denied any BNP involvement",
+   "attacker_party": "BNP",
+   "condition": "Injured and admitted to hospital; headline says hands and legs broken but article body does not detail injuries",
+   "case_police_action": "Not stated",
+   "sources": "https://dailyamadershomachar.com/national/5679/",
+   "reliability": "Single outlet (minor outlet); date inferred from 'last Sunday' in article of 24 Mar 2025",
+   "date_added": "2026-12-04"
+  },
   {
    "date": "2025-03-24",
    "name": "Abdul Hannan Masud (+ other activists)",
@@ -102,6 +119,23 @@
    "sources": "https://www.risingbd.com/politics/news/611282 | https://sarabangla.net/news/post-1021091/ | https://www.prothomalo.com/politics/clboptec1k",
    "reliability": "Multiple outlets; injury count varies",
    "date_added": "2026-12-02"
+  },
+  {
+   "date": "2025-06-24",
+   "name": "Mohsin Fakir (34) (+ his pregnant wife Jannatul Jara Nipa)",
+   "position": "Member, NCP Madaripur district coordination committee",
+   "organisation": "NCP",
+   "district": "Madaripur",
+   "location": "Rajoir – Hossainpur Union, Tatikanda area",
+   "type": "Beating",
+   "description": "After a dispute over an illegal sand-dredging pipeline, he was called out of his home to a nearby road at night and beaten; his pregnant wife was also beaten when she intervened.",
+   "alleged_attacker": "Enamul Sheikh (Jubo Dal leader, Hossainpur Union) and associates; Enamul says there was only a scuffle after Mohsin broke his pipe",
+   "attacker_party": "BNP (Jubo Dal)",
+   "condition": "Both injured; treated at Rajoir Upazila Health Complex",
+   "case_police_action": "Written complaint received by Rajoir PS; acting OC Mohammad Masud Khan said legal action after investigation",
+   "sources": "https://www.jagonews24.com/country/news/1031602",
+   "reliability": "Single outlet",
+   "date_added": "2026-12-04"
   },
   {
    "date": "2025-07-09",
@@ -1288,8 +1322,8 @@
    "alleged_attacker": "Two unidentified masked men; Shakil Ahmed and NCP blame banned Awami League",
    "attacker_party": "Awami League (suspected)",
    "condition": "No injuries; jute-stick pile burnt, no major damage (he was in Dhaka)",
-   "case_police_action": "Gangni PS acting OC Muhaddid Morshed Chowdhury: police sent to scene, those involved will be identified and legal action taken; no arrest or case reported",
-   "sources": "https://www.prothomalo.com/bangladesh/district/vg2wquvdwp | https://www.dailywaadaa.com/bangladesh/2026/12/01/fire-set-to-ncp-leaders-house-in-meherpur | https://tob.news/ncp-condemns-arson-attacks-on-homes-of-mahfuj-alam-two-leaders/ | https://www.thedailystar.net/news/crime-justice/news/ncp-leaders-ancestral-home-meherpur-set-fire-4337536",
+   "case_police_action": "Gangni PS acting OC Muhaddid Morshed Chowdhury: police sent to scene, those involved will be identified and legal action taken. Shakil Ahmed later filed a written complaint (ejahar) at Gangni PS against unidentified persons; no arrests reported as of 3 Dec (updated 2026-12-04)",
+   "sources": "https://www.prothomalo.com/bangladesh/district/vg2wquvdwp | https://www.dailywaadaa.com/bangladesh/2026/12/01/fire-set-to-ncp-leaders-house-in-meherpur | https://tob.news/ncp-condemns-arson-attacks-on-homes-of-mahfuj-alam-two-leaders/ | https://www.thedailystar.net/news/crime-justice/news/ncp-leaders-ancestral-home-meherpur-set-fire-4337536 | https://bangla.tob.news/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B6%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF/",
    "reliability": "Multiple outlets",
    "date_added": "2026-12-01"
   },
