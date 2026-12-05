@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "incidents": [
   {
    "date": "2025-03-23",
@@ -1022,6 +1022,23 @@
    "date_added": "2026-11-29"
   },
   {
+   "date": "2026-10-15",
+   "name": "NCP central office, Banglamotor (no person named)",
+   "position": "NCP central party office",
+   "organisation": "NCP",
+   "district": "Dhaka",
+   "location": "Banglamotor – road in front of NCP central office",
+   "type": "Cocktail (crude bomb) attack on party office",
+   "description": "Around 12:30 am a group on motorcycles threw three cocktails at the road in front of the NCP central office; one exploded and two did not.",
+   "alleged_attacker": "Unidentified group on motorcycles",
+   "attacker_party": "Unknown",
+   "condition": "No injuries or damage reported",
+   "case_police_action": "Police removed and disposed of the two unexploded cocktails and began an investigation; no arrests reported",
+   "sources": "https://www.bhorerkagoj.net/ncp/801966",
+   "reliability": "Single outlet (late catch – added after the fact)",
+   "date_added": "2026-12-05"
+  },
+  {
    "date": "2026-10-30",
    "name": "Rajib Uddin (+ family members)",
    "position": "NCP leader; UP chairman aspirant (post not stated)",
@@ -1037,6 +1054,23 @@
    "sources": "https://www.risingbd.com/bangladesh/news/670222 | https://nagorik.com/281771/",
    "reliability": "Multiple outlets",
    "date_added": "2026-12-02"
+  },
+  {
+   "date": "2026-11-03",
+   "name": "Abdullah Al Nadim",
+   "position": "Joint Convener, NCP (unit not stated; Jashore)",
+   "organisation": "NCP",
+   "district": "Jashore",
+   "location": "Jashore Sadar – Jashore 250-bed General Hospital (after an attack at Arbapur/Dighirpar)",
+   "type": "Beating",
+   "description": "Nadim was beaten and humiliated at the hospital after he spoke up for a youth, Al-Amin, who had been hacked over a local dispute; followers of the alleged attackers came to the hospital and a scuffle followed.",
+   "alleged_attacker": "Followers of Rabbi and Shamim (named by Al-Amin as among his attackers); Nadim says the attack on him was pre-planned",
+   "attacker_party": "Not stated",
+   "condition": "Beaten; no hospitalisation details reported",
+   "case_police_action": "Police brought the situation under control; Kotwali PS OC Kabir Hossain said the incident would be investigated and legal action taken; victims asked for CCTV review",
+   "sources": "https://www.rupalibangladesh.com/all-bd-news/news/177762",
+   "reliability": "Single outlet (minor outlet; late catch); context is a local dispute",
+   "date_added": "2026-12-05"
   },
   {
    "date": "2026-11-10",
