@@ -1411,6 +1411,40 @@
       "sources": "https://www.dailyamardesh.com/bangladesh/rangpur/amdfsww5grqw6 | https://dailybanglapost.com/country/75421 | https://www.drb.news/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%93-%E0%A6%B2%E0%A6%9F%E0%A6%BE/ | https://dailybanglapost.com/country/75623",
       "reliability": "Multiple outlets (Amar Desh, Daily Bangla Post) name Seemanta as a district Chhatra Shakti leader; full name and exact post not reported; DRB News names a different injured person (Rejaul Islam Rajib) and does not mention Chhatra Shakti",
       "date_added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Shanto Mridha; Rafiqul Islam Sakib",
+      "position": "Shanto Mridha: member, NCP Faridpur district committee; Rafiqul Islam Sakib: NCP activist",
+      "organisation": "NCP",
+      "district": "Faridpur",
+      "location": "Faridpur town – Bypass Road near the Rajbari road intersection",
+      "type": "Armed attack (hacked with sharp weapons)",
+      "description": "After NCP members detained Sirajul Islam Babul, whom they identified as a Ward 14 joint convener of the banned Awami League, and called police, a group armed with local weapons arrived before police did, attacked the NCP members and freed him.",
+      "alleged_attacker": "Associates of Sirajul Islam Babul (alleged by NCP); attackers not named or identified",
+      "attacker_party": "Awami League (suspected)",
+      "condition": "Both seriously injured; treated at Faridpur Medical College Hospital (Jugantor headline says they were hacked)",
+      "case_police_action": "Kotwali PS acting OC Mahmudul Hasan said he had not been informed and action would follow if a complaint is filed; no case or arrest reported as of 7 Dec",
+      "sources": "https://www.southbdnews24.com/2026/12/06/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D/ | https://www.dailyamardesh.com/bangladesh/dhaka/amduzmlq45b6j | https://www.jugantor.com/country-news/1195644 | https://www.sangbadporikrama.com/country/news/24113",
+      "reliability": "Multiple outlets (SouthBDNews24, Amar Desh; Jugantor headline). Date conflict: SouthBDNews24 (posted 6 Dec afternoon) says Saturday night 5 Dec; Amar Desh says Sunday night 6 Dec – 5 Dec used",
+      "date_added": "2026-12-07"
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Janvir Ibrahim (22)",
+      "position": "Senior joint convener, Jatiya Chhatra Shakti, Kadamtali thana unit",
+      "organisation": "Jatiya Chhatra Shakti",
+      "district": "Dhaka",
+      "location": "Kadamtali – Raerbagh bus stand area, in front of Putulbari Restaurant",
+      "type": "Stabbing",
+      "description": "While returning home from a relative's house around 11:30pm, he was attacked from behind by three or four people who stabbed him and fled.",
+      "alleged_attacker": "Unidentified miscreants; no suspects or motive reported",
+      "attacker_party": "Unknown",
+      "condition": "Stab wounds to right shoulder and back; treated at a local clinic then Dhaka Medical College Hospital emergency",
+      "case_police_action": "Kadamtali police informed; no arrest or case reported",
+      "sources": "https://sarabangla.net/news/politics/post-1124146/",
+      "reliability": "Single outlet (Sarabangla); found late – added retrospectively",
+      "date_added": "2026-12-07"
     }
   ],
   "coverage_start": "2025-02-28"
