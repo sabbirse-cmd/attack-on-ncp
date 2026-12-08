@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1445,6 +1445,23 @@
       "sources": "https://sarabangla.net/news/politics/post-1124146/",
       "reliability": "Single outlet (Sarabangla); found late – added retrospectively",
       "date_added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Rakibul Hasan Mithu (51)",
+      "position": "Senior joint convener, NCP Madhukhali upazila unit (Faridpur)",
+      "organisation": "NCP",
+      "district": "Dhaka",
+      "location": "Road 9 area, Banani, Dhaka",
+      "type": "Physical assault (mob beating, handed to police)",
+      "description": "His family says he was surrounded and beaten at night in Banani, then handed to police after a mob was formed; police say locals detained him on suspicion over a 13 November restaurant attack in Mohakhali, and he was shown arrested in that case.",
+      "alleged_attacker": "Followers of Rakibul Islam Ripon, described as representative of BNP reserved-seat MP and Faridpur-1 in-charge Helena Jerin Khan (family's allegation); Ripon did not respond to calls",
+      "attacker_party": "BNP (alleged, via MP's representative's followers)",
+      "condition": "Beaten; injuries not stated",
+      "case_police_action": "Banani police sent him to court; shown arrested in a case over the 13 Nov Mohakhali restaurant attack/vandalism/looting. Family and NCP Faridpur call the case fabricated and politically motivated and demand his release",
+      "sources": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpt2kvnkagsp | https://barlekhatoday.com/en/news/bn-20261207-19192",
+      "reliability": "Single major outlet (Ajker Patrika) + local site; police version conflicts with family's account",
+      "date_added": "2026-12-08"
     }
   ],
   "coverage_start": "2025-02-28"
