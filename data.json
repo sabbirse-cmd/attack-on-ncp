@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1462,6 +1462,23 @@
       "sources": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpt2kvnkagsp | https://barlekhatoday.com/en/news/bn-20261207-19192",
       "reliability": "Single major outlet (Ajker Patrika) + local site; police version conflicts with family's account",
       "date_added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Babu Sardar",
+      "position": "Central joint general secretary, Jatiya Juboshakti (Bangla Tribune; Dhaka Mail headline: joint secretary)",
+      "organisation": "NCP affiliate – Jatiya Juboshakti",
+      "district": "Gopalganj",
+      "location": "Gopalganj – taken off a moving bus that was stopped (exact spot not stated)",
+      "type": "Abduction and torture",
+      "description": "He was allegedly pulled off a bus in Gopalganj and held for several hours; a video circulated showing him announcing his resignation from NCP, chanting Awami League slogans, hitting himself with a shoe and being struck on the head.",
+      "alleged_attacker": "Activists of the banned Awami League (alleged by NCP leader Asif Mahmud Shojib Bhuyain and Juboshakti); attackers not named",
+      "attacker_party": "Awami League (banned)",
+      "condition": "Juboshakti leader Rifat Rashid said he was severely injured but is now safe outside Gopalganj and receiving hospital treatment before going to Dhaka; hospital not named",
+      "case_police_action": "No police statement, case or arrest reported; Asif Mahmud demanded a joint police–RAB–army operation and arrest of the abductors",
+      "sources": "https://www.banglatribune.com/law-and-crime/986400/ | https://www.dailywaadaa.com/crime/2026/12/09/ncp-youth-leader-abducted-tortured-forced-to-chant-joy-bangla-in-gopalganj | https://dhakamail.com/national/348723 (headline only; page did not load)",
+      "reliability": "Multiple outlets (Bangla Tribune, Daily Waadaa; Dhaka Mail headline); incident date inferred as Wednesday 9 Dec; claims come from NCP side, not independently confirmed",
+      "date_added": "2026-12-10"
     }
   ],
   "coverage_start": "2025-02-28"
