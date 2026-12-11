@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -342,6 +342,23 @@
       "date_added": "2026-12-02"
     },
     {
+      "date": "2025-12-12",
+      "name": "Nahidul Islam (Saju)",
+      "position": "Organising Secretary, NCP Rajshahi district committee; convener, Anti-Discrimination Student Movement Rajshahi district unit",
+      "organisation": "NCP",
+      "district": "Rajshahi",
+      "location": "Paba – Katakhali municipality, Dewanpara crossing",
+      "type": "Physical assault (group beating)",
+      "description": "Went with police to mediate a dispute between sand traders at Katakhali after a shop was vandalised; a large group attacked and beat him in front of the officers.",
+      "alleged_attacker": "Victim says 100–150 people led by Mamun (described as a BNP figure) and sand-ghat lessee Shihab; Shihab denied involvement and blamed a rival trader group; Mamun could not be reached",
+      "attacker_party": "BNP",
+      "condition": "Beaten; admitted to Rajshahi Medical College Hospital. Several police officers slightly injured trying to protect him",
+      "case_police_action": "Police brought situation under control and promised strict legal action; no arrests reported",
+      "sources": "https://www.dhakapost.com/country/416261",
+      "reliability": "Single outlet",
+      "date_added": "2026-12-11"
+    },
+    {
       "date": "2025-12-17",
       "name": "Hasan Uddin, Emdad Hossain, Rajib Uddin",
       "position": "NCP supporters campaigning for Hannan Masud",
@@ -357,6 +374,23 @@
       "sources": "https://www.ittefaq.com.bd/766428 | https://www.deshrupantor.com/647395",
       "reliability": "Multiple outlets; accused counter-alleges; date is report date",
       "date_added": "2026-12-02"
+    },
+    {
+      "date": "2025-12-18",
+      "name": "Abdul Hannan Masud (+ associates)",
+      "position": "Senior Joint Chief Coordinator, NCP; NCP candidate for Noakhali-6 (Hatiya)",
+      "organisation": "NCP",
+      "district": "Noakhali",
+      "location": "Hatiya (threats sent online)",
+      "type": "Death threats (Facebook Messenger)",
+      "description": "Death threats against Masud and his associates were sent to an NCP worker via Messenger from two Facebook accounts; a complaint was filed on 18 Dec (exact date the messages were sent not stated).",
+      "alleged_attacker": "Ishrat Raihan (Omi), son of former Charaishwar union chairman Abdul Halim (Azad); complaint also names six others",
+      "attacker_party": "Not stated",
+      "condition": "No physical harm",
+      "case_police_action": "Complaint filed 18 Dec 2025 by Masud's uncle Shamsul Tibrij; police arrested main accused Ishrat Raihan Omi on 20 Dec at Nandi Road; action against others under way",
+      "sources": "https://www.prothomalo.com/bangladesh/district/qk2tcvsgj5",
+      "reliability": "Single outlet; incident date = complaint date",
+      "date_added": "2026-12-11"
     },
     {
       "date": "2025-12-20",
@@ -1475,8 +1509,8 @@
       "alleged_attacker": "Activists of the banned Awami League (alleged by NCP leader Asif Mahmud Shojib Bhuyain and Juboshakti); attackers not named",
       "attacker_party": "Awami League (banned)",
       "condition": "Juboshakti leader Rifat Rashid said he was severely injured but is now safe outside Gopalganj and receiving hospital treatment before going to Dhaka; hospital not named",
-      "case_police_action": "No police statement, case or arrest reported; Asif Mahmud demanded a joint police–RAB–army operation and arrest of the abductors",
-      "sources": "https://www.banglatribune.com/law-and-crime/986400/ | https://www.dailywaadaa.com/crime/2026/12/09/ncp-youth-leader-abducted-tortured-forced-to-chant-joy-bangla-in-gopalganj | https://dhakamail.com/national/348723 (headline only; page did not load)",
+      "case_police_action": "No police statement, case or arrest reported; Asif Mahmud demanded a joint police–RAB–army operation and arrest of the abductors; Kashiani PS acting OC Mir Md Sajedur Rahman said on 10 Dec police had received no complaint and had no information about the incident; NCP leaders said he was released and heading to Dhaka (updated 2026-12-11)",
+      "sources": "https://www.banglatribune.com/law-and-crime/986400/ | https://www.dailywaadaa.com/crime/2026/12/09/ncp-youth-leader-abducted-tortured-forced-to-chant-joy-bangla-in-gopalganj | https://dhakamail.com/national/348723 (headline only; page did not load) | https://starnews.com.bd/country/30918/allegations-of-torture-against-a-yuba-shakti-leader-in-gopalganj-asif-mahmud-calls-for-intervention-by-joint-forces.html",
       "reliability": "Multiple outlets (Bangla Tribune, Daily Waadaa; Dhaka Mail headline); incident date inferred as Wednesday 9 Dec; claims come from NCP side, not independently confirmed",
       "date_added": "2026-12-10"
     },
