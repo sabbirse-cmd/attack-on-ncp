@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1530,6 +1530,23 @@
       "sources": "https://www.jugantor.com/country-news/1196916 | https://www.dailyamardesh.com/bangladesh/mymensingh/amdabyup3samb | https://bangla.bdnews24.com/tube/q4jbd1gml0 | https://www.prothomalo.com/video/bangladesh/3meb9mqb8l",
       "reliability": "Multiple outlets (Jugantor, Amar Desh, bdnews24; Prothom Alo video headline). Amar Desh meta description says Tuesday while text and other outlets say Wednesday night – 9 Dec used; cause of fire not officially established",
       "date_added": "2026-12-10"
+    },
+    {
+      "date": "2026-02-13",
+      "name": "M. I. Sumon; Rubayet (single name reported); Yasir Arafat (+ unnamed NCP activists)",
+      "position": "M. I. Sumon: organising secretary, NCP Rangpur district; Rubayet: joint coordinator, NCP Haragach; Yasir Arafat: chief coordinator, NCP Haragach thana",
+      "organisation": "NCP",
+      "district": "Rangpur",
+      "location": "Haragach, Rangpur – Saraia Ambagan, Mayabazar and Mollatari areas",
+      "type": "Attacks on homes / physical assault / looting",
+      "description": "After the February 2026 national election result, BNP workers allegedly attacked the homes of several Haragach NCP leaders, looting gold and cash from Sumon's house, smashing Yasir Arafat's gate and vandalising Rubayet's house; Rubayet was also beaten at Mayabazar and four NCP activists' motorcycles were smashed.",
+      "alleged_attacker": "BNP workers (per witnesses and police sources cited by Naya Diganta; NCP's Akhtar Hossain blamed Tarique Rahman); no individuals named; no BNP response reported",
+      "attacker_party": "BNP",
+      "condition": "Rubayet beaten (injuries not stated); no other injuries reported; homes vandalised, gold and cash looted, four motorcycles damaged",
+      "case_police_action": "Haragach police said officers inspecting the damaged homes were themselves attacked by BNP workers and returned with extra force; a general diary was filed over the attack on police. No case or arrest over the attacks on NCP leaders reported",
+      "sources": "https://dailynayadiganta.com/printed-edition/aKfw5LmLvp26",
+      "reliability": "Single outlet (Naya Diganta print edition, undated page); incident date inferred as Friday 13 Feb 2026 from 'yesterday afternoon' and the Friday 13 Feb press conference mentioned – may be 12 Feb; found incidentally on 12 Dec 2026, outside the daily look-back window",
+      "date_added": "2026-12-12"
     }
   ],
   "coverage_start": "2025-02-28"
