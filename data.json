@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1581,6 +1581,23 @@
       "sources": "https://www.prothomalo.com/bangladesh/district/45zb8duy8y | https://www.porikolpitobarta.com/2026/07/blog-post_07.html",
       "reliability": "Multiple outlets (Prothom Alo, Porikolpito Barta); injured named only by Prothom Alo and their NCP status stated only by Porikolpito Barta; date inferred as Mon 6 Jul 2026; found incidentally on 12 Dec 2026, outside the daily look-back window",
       "date_added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Asif Mahmud Sajib Bhuiyan (Saleh Uddin Sifat also named as a target by NCP)",
+      "position": "Senior Joint Member Secretary, NCP (Sifat: member, NCP political council/committee)",
+      "organisation": "NCP",
+      "district": "Dhaka",
+      "location": "Main road at Mayurvila area, between Mohammadpur Bus Stand and Tin Rasta crossing, Mohammadpur, Dhaka",
+      "type": "Petrol bomb attack on vehicle",
+      "description": "Around 9–9:15 pm a petrol bomb was thrown at the car carrying Asif Mahmud as it travelled from Mohammadpur Bus Stand toward Tin Rasta crossing; it missed the car and exploded on the road, causing panic. Asif told Prothom Alo the attack was clearly planned.",
+      "alleged_attacker": "Anik Khan, reported as a leader of the banned Chhatra League's Dhaka Metropolitan North unit (home in Gopalganj), arrested by police; a video of the blast was posted on Facebook by fugitive former AL ward councillor Tarekuzzaman Rajib. No denial reported.",
+      "attacker_party": "Awami League (banned) – Chhatra League",
+      "condition": "No injuries; car not damaged (per Mohammadpur OC)",
+      "case_police_action": "Police arrested Anik Khan (confirmed by ADC Jewel Rana, Mohammadpur zone). Mohammadpur OC Abdul Halim said police filed a regular case on their own as no complaint came from the targets; further arrests being sought.",
+      "sources": "https://www.prothomalo.com/bangladesh/capital/wob3zo7olz | https://www.kalbela.com/capital/360609 | https://barlekhatoday.com/en/news/bn-20261212-21419 | https://www.ittefaq.com.bd/825998/",
+      "reliability": "Multiple outlets (Prothom Alo, Kalbela, Ittefaq, Jamuna TV, Naya Diganta); whether Sifat was in the car is not stated",
+      "date_added": "2026-12-13"
     }
   ],
   "coverage_start": "2025-02-28"
