@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1610,11 +1610,45 @@
       "description": "Around 4 pm a large group allegedly surrounded his home, vandalised and looted it, and took him away; he was beaten with a hammer at an unknown location and released after his family paid a ransom.",
       "alleged_attacker": "At least 50 activists of the banned Awami League and Chhatra League, allegedly led by Muksudpur upazila Chhatra League president Riaz Ahmed Raj and general secretary Md Tariqul Islam (per NCP media cell and his wife Munmun Khanam). The two named leaders could not be reached for comment (Ittefaq).",
       "attacker_party": "Awami League (banned) – Chhatra League",
-      "condition": "Beaten with a hammer on various parts of the body; found unconscious at the Muksudpur upazila Chhatra League office and moved to Dhaka; being treated at Kuwait Bangladesh Friendship (Maitree) Government Hospital, Uttara",
-      "case_police_action": "No police statement, case or arrest reported. Family says Tk 50 lakh ransom was demanded and Tk 12 lakh paid before his release.",
-      "sources": "https://www.jugantor.com/country-news/1198359 | https://www.ittefaq.com.bd/826104/ | https://www.dailywaadaa.com/crime/2026/12/13/ncp-leader-abducted-beaten-with-hammer-in-gopalganj | https://www.mzamin.com/article/69755",
+      "condition": "Beaten with a hammer on various parts of the body; found unconscious at the Muksudpur upazila Chhatra League office and moved to Dhaka; being treated at Kuwait Bangladesh Friendship (Maitree) Government Hospital, Uttara; family rescued him after 1 am on Saturday (Amar Desh)",
+      "case_police_action": "No police statement, case or arrest reported. Family says Tk 50 lakh ransom was demanded and Tk 12 lakh paid before his release. NCP's Amina Ferdous said the Gopalganj SP and Muksudpur OC 'expressed helplessness' when informed by an NCP MP, who then called the IGP; still no case or arrest reported (updated 2026-12-14)",
+      "sources": "https://www.jugantor.com/country-news/1198359 | https://www.ittefaq.com.bd/826104/ | https://www.dailywaadaa.com/crime/2026/12/13/ncp-leader-abducted-beaten-with-hammer-in-gopalganj | https://www.mzamin.com/article/69755 | https://www.dailyamardesh.com/bangladesh/dhaka/amd65owrr4fxf",
       "reliability": "Multiple outlets (Jugantor, Ittefaq, Daily Waadaa; Manab Zamin headline), all based on NCP press release and family account, not independently verified. Date: reports say 'Friday' (11 Dec 2026); Ittefaq writes 'Friday, 12 December', which conflicts with the calendar",
       "date_added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "Unnamed NCP leader (name not published)",
+      "position": "NCP leader (post not stated)",
+      "organisation": "NCP",
+      "district": "Gopalganj",
+      "location": "Near Majra Primary School bus stand, Sajail union, Kashiani upazila",
+      "type": "Physical assault / humiliation",
+      "description": "Around 11:30 am, during a half-day 'lockdown' called by the banned Awami League, several people stopped him as he rode a motorcycle toward Dhaka, searched his phone, beat him and allegedly made him hold a plate and sing 'I Have a Plan'.",
+      "alleged_attacker": "Several unnamed people alleged to be activists of an Awami League-affiliated organisation (organisation not named); no comment from the accused",
+      "attacker_party": "Awami League (suspected)",
+      "condition": "Beaten; extent of injuries not stated",
+      "case_police_action": "Not stated",
+      "sources": "https://www.amarsangbad.com/country/news/367866",
+      "reliability": "Single outlet (Amar Sangbad); victim not named and no comment obtained from victim or accused",
+      "date_added": "2026-12-14"
+    },
+    {
+      "date": "2026-07-31",
+      "name": "Nasiruddin Patwary (+ one NCP activist)",
+      "position": "Chief Coordinator, NCP",
+      "organisation": "NCP",
+      "district": "Sylhet",
+      "location": "Jaintiapur upazila – on the way back from a rally",
+      "type": "Attack on vehicle",
+      "description": "Late at night in heavy rain, as NCP leaders returned from a rally in Jaintiapur, unidentified assailants allegedly smashed the windows of a microbus in the convoy; NCP called it a fresh attack after the Golapganj convoy attack.",
+      "alleged_attacker": "Unidentified assailants (per Patwary's Facebook post)",
+      "attacker_party": "Unknown",
+      "condition": "Patwary and an activist hurt by shattered glass (bleeding hands), per NCP",
+      "case_police_action": "Jaintiapur PS OC Mahbubul Alam Molla called the allegation 'completely false', saying the leaders left safely under police escort",
+      "sources": "https://www.tbsnews.net/bangladesh/politics/ncp-alleges-fresh-attack-during-sylhet-march-police-deny-claim-1503336",
+      "reliability": "Single outlet (TBS, based on NCP/Facebook claims); police deny the attack occurred; late addition found incidentally on 14 Dec 2026, outside the daily look-back window",
+      "date_added": "2026-12-14"
     }
   ],
   "coverage_start": "2025-02-28"
