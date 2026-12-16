@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1666,6 +1666,40 @@
       "sources": "https://www.thedailystar.net/news/crime-justice/news/ncp-leader-sarjis-alams-ancestral-home-set-fire-panchagarh-4361356 | https://www.ajkerpatrika.com/bangladesh/panchagarh/ajp8yzhdnus51 | https://dailybanglapost.com/country/77502 | https://www.thedailystar.net/news/politics/news/room-sarjis-alams-panchagarh-home-set-fire-intent-kill-him-akhter-hossen-4361616",
       "reliability": "Multiple outlets; petrol-bomb claim is the family's, police preliminarily say petrol was poured; attacker attribution is NCP's allegation",
       "date_added": "2026-12-15"
+    },
+    {
+      "date": "2026-10-14",
+      "name": "NCP Bogura district office (no person injured)",
+      "position": "Not stated (party office)",
+      "organisation": "NCP",
+      "district": "Bogura",
+      "location": "NCP district office beside Altafunnesa playground, Bogura town",
+      "type": "Arson on party office",
+      "description": "Between about 1:00 and 1:30 am, unidentified people splashed petrol-like fuel on the NCP district office and set it on fire; a circulating video shows three young men igniting it while a fourth films.",
+      "alleged_attacker": "Unidentified 'miscreants'; district NCP member secretary Sultan Mahmud suspected remnants of the ousted government but said he could not name anyone",
+      "attacker_party": "Unknown",
+      "condition": "No injuries reported; extent of damage not stated (banners reported burned)",
+      "case_police_action": "Police media spokesperson Addl SP Atowar Rahman said police were aware but had no written complaint; action promised after investigation if a complaint is filed; NCP demanded an impartial probe at a 15 Oct press conference; no arrests reported",
+      "sources": "https://dailybanglapost.com/country/66036 | https://banglaaffairs.com/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2/ | https://www.dailykaratoa.com/article/187488",
+      "reliability": "Multiple outlets (Daily Bangla Post, Bangla Affairs, Daily Karatoa); added late (backfill)",
+      "date_added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "NCP Jhalakathi district office (no person injured)",
+      "position": "Not stated (party office)",
+      "organisation": "NCP",
+      "district": "Jhalakathi",
+      "location": "Third-floor rented NCP district office, building on the road in front of the DC office, Jhalakathi town",
+      "type": "Vandalism of party office",
+      "description": "NCP members arriving on 15 Dec to prepare Victory Day events found the recently opened district office broken into, with tables, chairs, banners and festoons vandalised and scattered.",
+      "alleged_attacker": "Unidentified; former district convener Mainul Islam Manna said the party accuses no political party, and district convener HM Zakir Hossain said it is unclear who did it",
+      "attacker_party": "Unknown",
+      "condition": "No injuries; furniture, banners and festoons damaged",
+      "case_police_action": "Jhalakathi Sadar PS acting OC Anwarul Islam said NCP informed police around 10 pm on 15 Dec and lawful action would follow a complaint; police visited the site; no case or arrests reported",
+      "sources": "https://www.dailyamardesh.com/bangladesh/barisal/amdh2nzswhwgd | https://bangla-times.com/166515-2 | https://www.kalerkantho.com/online/country-news/2026/12/15/1781039",
+      "reliability": "Multiple outlets (Amar Desh, Bangla Times, Kaler Kantho); exact time of vandalism unclear (reports give ~2 pm or ~10:45 pm discovery)",
+      "date_added": "2026-12-16"
     }
   ],
   "coverage_start": "2025-02-28"
