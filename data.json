@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1700,6 +1700,23 @@
       "sources": "https://www.dailyamardesh.com/bangladesh/barisal/amdh2nzswhwgd | https://bangla-times.com/166515-2 | https://www.kalerkantho.com/online/country-news/2026/12/15/1781039",
       "reliability": "Multiple outlets (Amar Desh, Bangla Times, Kaler Kantho); exact time of vandalism unclear (reports give ~2 pm or ~10:45 pm discovery)",
       "date_added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Rifat Rashid (Rashidul Islam) (family home; parents and family members inside)",
+      "position": "Organising secretary, Jatiya Juboshakti (NCP youth wing)",
+      "organisation": "NCP affiliate – Jatiya Juboshakti",
+      "district": "Dhaka",
+      "location": "His family home, Gouripur area (Durgapur per Dhaka Tribune), Ashulia, Savar upazila",
+      "type": "Arson attack on home",
+      "description": "Around 11:45 pm–midnight, attackers allegedly threw a petrol bomb or splashed fuel on the wall of his tin-shed semi-pucca house and set it alight; neighbours put out the fire quickly.",
+      "alleged_attacker": "Rifat Rashid's written complaint names 11 people linked to the banned Awami League and affiliates, including former Dhaka-19 MP Saiful Islam, Talukdar Touhid Jang Murad, Ashulia thana AL president Md Faruk Hasan and upazila Chhatra League president Atikur Rahman, plus 15–20 unidentified people; police described the attackers as unidentified; no response from the accused reported",
+      "attacker_party": "Awami League (banned) (alleged)",
+      "condition": "No injuries reported; fire damage to the house wall; police said no major damage",
+      "case_police_action": "Written complaint filed at Ashulia PS on 17 Dec; SI Abdul Hai visited and recovered a partly burnt plastic bottle suspected to have held petrol; investigating officer Harun-or-Rashid said the case was being processed; no arrests reported",
+      "sources": "https://www.prothomalo.com/bangladesh/district/n7xm6fyymi | https://www.ajkerpatrika.com/bangladesh/dhaka/ajpf5lrfwu4ja | https://bangla.dhakatribune.com/bangladesh/115078/%E0%A6%AF%E0%A7%81%E0%A6%AC-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A6%BE%E0%A6%A4-%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0",
+      "reliability": "Multiple outlets (Prothom Alo, Ajker Patrika, Dhaka Tribune Bangla); minor differences on method (petrol bomb vs fuel splashed) and village name",
+      "date_added": "2026-12-18"
     }
   ],
   "coverage_start": "2025-02-28"
