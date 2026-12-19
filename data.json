@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1564,6 +1564,23 @@
       "sources": "https://bdnews24.com/bangladesh/34b9021abf62",
       "reliability": "Single outlet (bdnews24 English); incident date inferred as Wed 12 Nov 2025 from 'Wednesday' in a 13 Nov report; found incidentally on 12 Dec 2026, outside the daily look-back window",
       "date_added": "2026-12-12"
+    },
+    {
+      "date": "2026-06-30",
+      "name": "Ulfatur Rahman Rakib",
+      "position": "Chief organiser, Chittagong University unit, Jatiya Chhatra Shakti",
+      "organisation": "NCP affiliate – Jatiya Chhatra Shakti",
+      "district": "Chattogram",
+      "location": "In front of Shahjalal Hall, Chittagong University campus",
+      "type": "Physical assault (beating)",
+      "description": "Around 11:30 pm, after he took students injured in an earlier scuffle (a dispute over watching a World Cup match) to the university medical centre, Chhatra Dal members surrounded and beat him in front of Shahjalal Hall, reportedly in view of the proctor and security staff; journalists filming were obstructed and harassed.",
+      "alleged_attacker": "Chhatra Dal members at Chittagong University; Rakib says CU Chhatra Dal vice-president Ahsan Habib phoned to threaten him beforehand and was present. Chhatra Dal senior joint general secretary Mohammad Yasin said it arose from a match-viewing dispute and promised organisational action against those accused; no outright denial reported.",
+      "attacker_party": "BNP (Chhatra Dal)",
+      "condition": "Badly beaten; witnesses said both his ears were bleeding (Jugantor); injured given first aid at the university medical centre and discharged. The proctor and several assistant proctors were also hurt while intervening.",
+      "case_police_action": "No case or arrest reported; proctor said the university would act under its rules against those involved; Chhatra Dal promised organisational action",
+      "sources": "https://www.risingbd.com/campus/news/654882 | https://www.jugantor.com/campus/1121016",
+      "reliability": "Multiple outlets (Risingbd, Jugantor); campus clash with a non-political trigger (World Cup match dispute); late addition – found on 2026-12-19 while checking for gaps",
+      "date_added": "2026-12-19"
     },
     {
       "date": "2026-07-06",
