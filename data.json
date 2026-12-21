@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1768,6 +1768,23 @@
       "sources": "https://www.fns24.com/single/98575/",
       "reliability": "Single outlet (FNS24, news agency) based on an organisational statement; not independently verified",
       "date_added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Sakhawat (single name reported)",
+      "position": "NCP worker (কর্মী); post not stated",
+      "organisation": "NCP",
+      "district": "Noakhali",
+      "location": "Hatiya Upazila Health Complex, Hatiya upazila (later chases on roads incl. Oskhali Bazar)",
+      "type": "Physical assault (beating during clash)",
+      "description": "Around 12:30 pm, as NCP MP Abdul Hannan Masud's inspection visit turned into an argument and scuffle with the hospital RMO and staff, NCP worker Sakhawat, who was at the hospital, was reportedly beaten and injured; the trouble later spread into road chases between BNP and NCP activists in which at least 10 people were hurt.",
+      "alleged_attacker": "The MP's political rivals (no individuals named) per Amar Desh; Jugantor frames the wider street clash as BNP vs NCP but does not say who beat Sakhawat. The RMO in turn alleges the MP's companions attacked him; no BNP leader could be reached for comment (Daily Star).",
+      "attacker_party": "Not stated",
+      "condition": "Beaten and injured; extent not stated; injured in the clash were treated at Hatiya Upazila Health Complex",
+      "case_police_action": "Police deployed; acting OC Mohammad Kabir Hossain said the situation was calm and action would follow a written complaint; no case or arrests reported. Upazila health officer issued a show-cause notice to the RMO.",
+      "sources": "https://www.dailyamardesh.com/bangladesh/chattogram/amdkvpex06fz3 | https://www.jugantor.com/country-news/1201795 | https://www.thedailystar.net/news/politics/news/heated-exchange-between-hannan-masud-and-hospital-rmo-turns-clash-hatiya-4365516",
+      "reliability": "Multiple outlets report the clash; only Amar Desh and Jugantor name Sakhawat as beaten; attacker identity not specified; mutual-clash context (MP's side also accused of attacking hospital staff)",
+      "date_added": "2026-12-21"
     }
   ],
   "coverage_start": "2025-02-28"
