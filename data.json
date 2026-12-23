@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1836,6 +1836,23 @@
       "sources": "https://thedailycampus.com/student-movement-politics/261051",
       "reliability": "Single outlet; added late from archived news",
       "date_added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Saif Hasan Khan",
+      "position": "Member Secretary, NCP Faridpur district unit",
+      "organisation": "NCP",
+      "district": "Faridpur",
+      "location": "Badarpur area, Faridpur town, in front of the Department of Environment office (Kotwali PS area)",
+      "type": "Cocktail (crude bomb) attack on vehicle",
+      "description": "Around 11 pm, as he drove home from his office, two helmeted men on a motorcycle who had been following him threw three cocktails at his private car; the devices exploded and CCTV footage of the attack circulated on Facebook.",
+      "alleged_attacker": "Two unidentified helmeted men on a motorcycle (described in reports only as miscreants); no party named",
+      "attacker_party": "Unknown",
+      "condition": "Not injured; car damaged",
+      "case_police_action": "Kotwali PS acting OC Mahmudul Hasan said no one had filed a complaint; no case or arrests reported",
+      "sources": "https://www.jugantor.com/country-news/1202817 | https://www.sangbadporikrama.com/country/news/25067",
+      "reliability": "Multiple outlets (Jugantor, Sangbad Porikrama); headline of Daily Inqilab also reports it",
+      "date_added": "2026-12-23"
     }
   ],
   "coverage_start": "2025-02-28"
