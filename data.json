@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1870,6 +1870,40 @@
       "sources": "https://www.jugantor.com/politics/1202110",
       "reliability": "Single outlet",
       "date_added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Md. Zulfikar Haider Biplab",
+      "position": "Joint member secretary, NCP Narayanganj district unit",
+      "organisation": "NCP",
+      "district": "Narayanganj",
+      "location": "Fatullah – Kayempur Botomtola, near ABC School (fast-food shop)",
+      "type": "Arson near shop + death threat",
+      "description": "At about 3:30 am a fast-food shop next to his own fast-food shop was set on fire; he believes the attackers mistook it for his shop and says they threatened to kill him and hide his body.",
+      "alleged_attacker": "Unidentified miscreants",
+      "attacker_party": "Unknown",
+      "condition": "No injuries reported; neighbouring shop damaged by fire",
+      "case_police_action": "Written complaint filed against unknown persons at Fatullah Model PS on the evening of 19 Dec; SI Raihan Nur said it would be investigated; CCTV footage of the fire exists; no arrests reported",
+      "sources": "https://bangla.tob.news/%E0%A6%AB%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%8B/",
+      "reliability": "Single outlet (The Our Bangladesh / tob.news); date inferred ('early Saturday'); not independently verified",
+      "date_added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Md. Hazrat Ali (22)",
+      "position": "Joint member secretary (office), NCP Sirajganj district committee; former Sirajganj district coordinator, July uprising student movement",
+      "organisation": "NCP",
+      "district": "Sirajganj",
+      "location": "Kamarkhanda upazila (family home)",
+      "type": "Attempted arson on home (petrol bombs)",
+      "description": "At about 2:30 am three men allegedly entered his home carrying petrol bombs and tried to set it on fire; they fled when his brother Robiul Islam woke and opened the door.",
+      "alleged_attacker": "Md. Mizanur Rahman Khandaker (63), described as adviser to Kamarkhanda upazila Awami League, and Md. Monirul Islam (45) and Md. Abdul Karim Khandaker (36), described as upazila Jubo League workers (neighbours), per Hazrat Ali; no response from the accused reported",
+      "attacker_party": "Awami League (banned)",
+      "condition": "No injuries or damage reported",
+      "case_police_action": "Complaint received at Kamarkhanda PS on 23 Dec; acting OC said it would be investigated and legal action taken; no case number or arrests reported",
+      "sources": "https://bartabazar.com/news/395856/",
+      "reliability": "Single outlet (Barta Bazar); not independently verified",
+      "date_added": "2026-12-25"
     }
   ],
   "coverage_start": "2025-02-28"
