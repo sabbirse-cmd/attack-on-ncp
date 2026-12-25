@@ -1867,8 +1867,8 @@
       "attacker_party": "Awami League (suspected)",
       "condition": "Not harmed (threat only)",
       "case_police_action": "Mobasshir Ali informed police; RMP spokesperson Gazi Ur Rahman said no formal complaint had been received and police were checking the number; NCP to decide on a GD",
-      "sources": "https://www.jugantor.com/politics/1202110",
-      "reliability": "Single outlet",
+      "sources": "https://www.jugantor.com/politics/1202110 | https://www.dailyamardesh.com/bangladesh/rajshahi/amd5vt97kcfu1",
+      "reliability": "Multiple outlets (Jugantor, Amar Desh)",
       "date_added": "2026-12-23"
     },
     {
@@ -1903,6 +1903,40 @@
       "case_police_action": "Complaint received at Kamarkhanda PS on 23 Dec; acting OC said it would be investigated and legal action taken; no case number or arrests reported",
       "sources": "https://bartabazar.com/news/395856/",
       "reliability": "Single outlet (Barta Bazar); not independently verified",
+      "date_added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Wahiduzzaman Suman",
+      "position": "Joint member secretary, NCP Dhaka Metropolitan North; aspiring nominee in the last national parliamentary election",
+      "organisation": "NCP",
+      "district": "Tangail",
+      "location": "Kedarpur bridge area, Nagarpur upazila (on the way from Dhaka to his village home)",
+      "type": "Armed attack on vehicle",
+      "description": "At about 11 pm, armed attackers allegedly struck his private car near Kedarpur bridge as he travelled to his village home; the car was damaged. Suman said they intended to kill him.",
+      "alleged_attacker": "Awami League men ('remnants of the fugitive government'), per Suman; no individuals named; no response from the accused reported",
+      "attacker_party": "Awami League (suspected)",
+      "condition": "No injuries; car damaged",
+      "case_police_action": "Complaint filed at Nagarpur PS on the night of 24 Dec; no police comment or arrests reported; NCP held a press conference in protest",
+      "sources": "https://www.dailyamardesh.com/bangladesh/amdvn0aby7v2t",
+      "reliability": "Single outlet (Amar Desh)",
+      "date_added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "A.M.Z. Shahriar Juhin",
+      "position": "Joint organizing secretary, Jatiya Chhatra Shakti central committee, and convener, Chhatra Shakti Bogura district unit (Kalbela: deputy organizing secretary, Rajshahi division); NCP-nominated candidate for Bogura Sadar upazila parishad chairman",
+      "organisation": "Jatiya Chhatra Shakti / NCP",
+      "district": "Bogura",
+      "location": "NCP office near Altafunnesa Playground and his home, Bogura Sadar",
+      "type": "Death threat (shroud cloth and note by courier)",
+      "description": "Parcels sent through a courier to the NCP office and his home contained a white shroud cloth and a handwritten note saying he would be killed, that his 'name is on the list' and that he should seek forgiveness from everyone including 'my leader'. He also said two men on a motorcycle followed him home that night.",
+      "alleged_attacker": "Unidentified; Juhin suspects backing from remnants of the ousted Awami League government",
+      "attacker_party": "Awami League (suspected)",
+      "condition": "Not harmed",
+      "case_police_action": "GD filed at Bogura Sadar PS on the night of 24 Dec; OC said it would be verified and legal action taken; no arrests reported",
+      "sources": "https://www.kalbela.com/country-news/364955 | https://www.risingbd.com/bangladesh/news/677413 | https://protidinerbangladesh.com/country/192211 | https://www.channel24bd.tv/countries/article/367050/ | https://bartabazar.com/news/396475/",
+      "reliability": "Multiple outlets; Chhatra Shakti post described differently by outlets",
       "date_added": "2026-12-25"
     }
   ],
