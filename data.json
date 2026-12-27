@@ -1935,7 +1935,7 @@
       "attacker_party": "Awami League (suspected)",
       "condition": "Not harmed",
       "case_police_action": "GD filed at Bogura Sadar PS on the night of 24 Dec; OC said it would be verified and legal action taken; no arrests reported",
-      "sources": "https://www.kalbela.com/country-news/364955 | https://www.risingbd.com/bangladesh/news/677413 | https://protidinerbangladesh.com/country/192211 | https://www.channel24bd.tv/countries/article/367050/ | https://bartabazar.com/news/396475/",
+      "sources": "https://www.kalbela.com/country-news/364955 | https://www.risingbd.com/bangladesh/news/677413 | https://protidinerbangladesh.com/country/192211 | https://www.channel24bd.tv/countries/article/367050/ | https://bartabazar.com/news/396475/ | https://www.jugantor.com/country-news/1204093 | https://www.banglatribune.com/country/rajshahi/989665/",
       "reliability": "Multiple outlets; Chhatra Shakti post described differently by outlets",
       "date_added": "2026-12-25"
     },
@@ -1953,6 +1953,23 @@
       "condition": "Not harmed",
       "case_police_action": "Sujanagar PS acting OC Mozaffar Hossain visited around 9 pm and seized the shroud and note; police said legal action would follow with or without a complaint; she said she would file a GD on 27 Dec morning; no arrests reported",
       "sources": "https://www.ajkerpatrika.com/bangladesh/pabna/ajpz3hi9zi04f | https://www.risingbd.com/bangladesh/news/677613 | https://www.channel24bd.tv/countries/article/367340/",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Rafsan Jani",
+      "position": "Office Secretary, NCP Chattogram Metropolitan (city) unit",
+      "organisation": "NCP",
+      "district": "Chattogram",
+      "location": "Chattogram city – Notunpara (Natunpara) area, near Baluchhara, Bayezid Bostami police station area",
+      "type": "Beating with sticks during attack on police and BNP-NCP activists",
+      "description": "Activists of the banned Awami League reportedly attacked police and BNP and NCP activists in Notunpara on Sunday afternoon around a planned AL procession at Baluchhara. Rafsan Jani was beaten with sticks and blunt objects; a police sub-inspector was shot in the leg in the same clash.",
+      "alleged_attacker": "Activists of the banned Awami League (as reported by Prothom Alo and Dhaka Tribune); no response from AL reported",
+      "attacker_party": "Awami League (banned)",
+      "condition": "Injured; treated at Chattogram Medical College Hospital",
+      "case_police_action": "Police were deployed in the area; SI Ariful Islam of Bayezid Bostami police station shot in the right leg. No arrests or case reported as of 27 Dec",
+      "sources": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3 | https://www.dhakatribune.com/bangladesh/nation/428758/si-shot-ncp-leader-injured-in-clash-in-chittagong",
       "reliability": "Multiple outlets",
       "date_added": "2026-12-27"
     }
