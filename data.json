@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -1938,6 +1938,23 @@
       "sources": "https://www.kalbela.com/country-news/364955 | https://www.risingbd.com/bangladesh/news/677413 | https://protidinerbangladesh.com/country/192211 | https://www.channel24bd.tv/countries/article/367050/ | https://bartabazar.com/news/396475/",
       "reliability": "Multiple outlets; Chhatra Shakti post described differently by outlets",
       "date_added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Sadia Kuddus (Sadia Quddus)",
+      "position": "Spokesperson, Jatiya Chhatra Shakti Pabna district unit; described as an NCP leader in Sujanagar (former joint member secretary, Anti-Discrimination Student Movement Pabna unit)",
+      "organisation": "Jatiya Chhatra Shakti / NCP",
+      "district": "Pabna",
+      "location": "Family home, Niyogir Bonogram, Sujanagar municipality, Sujanagar upazila",
+      "type": "Death threat (shroud cloth and handwritten note left at home)",
+      "description": "Around 7:30 pm her father found a white burial shroud and a handwritten note left by the gate of their home; the note called her a 'Razakar', said her time was running out and threatened to kill her. She said she had also been getting threatening calls from various numbers for several days.",
+      "alleged_attacker": "Unidentified; the note was signed 'Bangladesh Awami League' (no individual named or confirmed by police)",
+      "attacker_party": "Awami League (suspected)",
+      "condition": "Not harmed",
+      "case_police_action": "Sujanagar PS acting OC Mozaffar Hossain visited around 9 pm and seized the shroud and note; police said legal action would follow with or without a complaint; she said she would file a GD on 27 Dec morning; no arrests reported",
+      "sources": "https://www.ajkerpatrika.com/bangladesh/pabna/ajpz3hi9zi04f | https://www.risingbd.com/bangladesh/news/677613 | https://www.channel24bd.tv/countries/article/367340/",
+      "reliability": "Multiple outlets",
+      "date_added": "2026-12-27"
     }
   ],
   "coverage_start": "2025-02-28"
