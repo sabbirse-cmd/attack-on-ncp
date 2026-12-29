@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "incidents": [
     {
       "date": "2025-03-23",
@@ -2040,6 +2040,23 @@
       "sources": "https://banglatribune.com/country/chitagong/990363/ | https://www.dailyamardesh.com/bangladesh/chattogram/amd294oimpl43 | https://bartabazar.com/news/398111/",
       "reliability": "Multiple outlets; Bangla Tribune and Amar Desh date the fire to early Monday 28 Dec, Barta Bazar to early Sunday 27 Dec",
       "date_added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "NCP Lohagara upazila office (no person reported injured)",
+      "position": "Party office; no individual leader named",
+      "organisation": "NCP",
+      "district": "Narail",
+      "location": "Lohagara upazila – Lakshmipasha Chowrasta, in front of the upazila parishad",
+      "type": "Vandalism and looting of party office",
+      "description": "During a banned Awami League procession in Lohagara early on Monday, the NCP upazila office was vandalised along with nearby BNP and Jubo Dal offices; MZamin reports NCP and BNP offices and shops at the crossroads were also looted.",
+      "alleged_attacker": "Awami League and affiliate activists, reportedly led by upazila AL general secretary Syed Moshiur Rahman (per MZamin); Rising BD does not name who vandalised the NCP office but Lohagara BNP leaders blamed AL members for the violence; no AL response reported",
+      "attacker_party": "Awami League (banned)",
+      "condition": "No NCP injuries reported; office vandalised (extent of damage not stated)",
+      "case_police_action": "Not stated; Rising BD said the Narail Sadar and Lohagara OCs could not be reached. No case or arrests reported",
+      "sources": "https://www.risingbd.com/bangladesh/news/677922 | https://mzamin.com/article/74977",
+      "reliability": "Multiple outlets (brief mentions within wider reports on AL procession violence in Narail)",
+      "date_added": "2026-12-29"
     }
   ],
   "coverage_start": "2025-02-28"
